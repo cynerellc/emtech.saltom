@@ -1,0 +1,2138 @@
+{
+  "company": {
+    "name": "Saltom Medical Equipment Trading LLC",
+    "tagline": "Quality Medical Products at Economic Prices",
+    "established": 1998,
+    "headquarters": "Al Jurf 1 Industrial Area, Ajman, UAE",
+    "poBox": "P.O. Box: 5998, U.A.E.",
+    "phone": "+971-6-7431551",
+    "email": "info@saltommedical.com",
+    "website": "www.saltommedical.com"
+  },
+  "categories": [
+    {
+      "id": "syringes-and-needles",
+      "name": "Syringes & Needles",
+      "icon": "Syringe",
+      "description": "Premium quality disposable syringes and hypodermic needles manufactured with medical-grade polypropylene and stainless steel. Featuring 3-facet lancet point technology for minimal penetration force and reduced patient discomfort.",
+      "image": "/images/categories/syringes-and-needles.jpg",
+      "productCount": 24,
+      "products": [
+        {
+          "id": "bromed-3ml-luer-lock-syringe",
+          "name": "BROMED 3ml Luer Lock Syringe",
+          "brand": "BROMED",
+          "description": "3ml disposable syringe with Luer Lock tip for secure needle connection. Crystal clear barrel with precise graduation markings. Smooth plunger action with natural rubber-free latex-free piston.",
+          "image": "/images/products/syringes-and-needles/3ml-luer-lock-syringe.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "volume": "3ml",
+            "tip": "Luer Lock",
+            "material": "Medical Grade Polypropylene",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 100",
+            "certification": "ISO 13485, CE Marked",
+            "shelfLife": "5 Years",
+            "origin": "India/China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-5ml-luer-slip-syringe",
+          "name": "BROMED 5ml Luer Slip Syringe",
+          "brand": "BROMED",
+          "description": "5ml disposable syringe with Luer Slip tip for quick needle attachment. Translucent barrel with bold graduation lines for accurate dosage measurement. Individually blister packed for sterility assurance.",
+          "image": "/images/products/syringes-and-needles/5ml-luer-slip-syringe.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "volume": "5ml",
+            "tip": "Luer Slip",
+            "material": "Medical Grade Polypropylene",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 100",
+            "certification": "ISO 13485, CE Marked",
+            "shelfLife": "5 Years",
+            "origin": "India/China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-10ml-syringe",
+          "name": "BROMED 10ml Disposable Syringe",
+          "brand": "BROMED",
+          "description": "10ml general-purpose disposable syringe suitable for medication administration, irrigation, and aspiration. Features smooth-gliding plunger and clear barrel with accurate scaling.",
+          "image": "/images/products/syringes-and-needles/10ml-syringe.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "volume": "10ml",
+            "tip": "Luer Lock",
+            "material": "Medical Grade Polypropylene",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 100",
+            "certification": "ISO 13485, CE Marked",
+            "shelfLife": "5 Years",
+            "origin": "India/China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-hypodermic-needle-21g",
+          "name": "BROMED Hypodermic Needle 21G",
+          "brand": "BROMED",
+          "description": "21-gauge hypodermic needle with ultra-sharp 3-facet lancet point made from cold-rolled Japanese stainless steel. Color-coded hub for easy size identification. Individually packaged for maximum sterility.",
+          "image": "/images/products/syringes-and-needles/hypodermic-needle-21g.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "gauge": "21G",
+            "length": "1.5 inch (38mm)",
+            "material": "Japanese Stainless Steel",
+            "hub": "Color-coded Polypropylene",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 100",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-insulin-syringe-1ml",
+          "name": "BROMED Insulin Syringe 1ml",
+          "brand": "BROMED",
+          "description": "1ml insulin syringe with permanently attached 29G x 12.7mm needle. Fine graduation markings at every unit for precise insulin dosing. Ultra-thin wall needle for comfortable injection.",
+          "image": "/images/products/syringes-and-needles/insulin-syringe-1ml.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "volume": "1ml (100 units)",
+            "needle": "29G x 12.7mm (permanently attached)",
+            "material": "Medical Grade Polypropylene",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 100",
+            "certification": "ISO 13485, CE Marked",
+            "shelfLife": "5 Years",
+            "origin": "India"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "iv-infusion",
+      "name": "IV Infusion Products",
+      "icon": "Droplets",
+      "description": "Complete range of intravenous infusion products including IV cannulas, infusion sets, extension tubes, and three-way stopcocks. Designed for reliable fluid delivery and patient safety in clinical settings.",
+      "image": "/images/categories/iv-infusion.jpg",
+      "productCount": 18,
+      "products": [
+        {
+          "id": "cathy-iv-cannula-20g",
+          "name": "CATHY IV Cannula 20G",
+          "brand": "CATHY",
+          "description": "20-gauge IV cannula with flexible FEP catheter and sharp, tri-bevel needle for smooth venipuncture. Features transparent flashback chamber for quick blood visualization and injection port with cap.",
+          "image": "/images/products/iv-infusion/cathy-iv-cannula-20g.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "gauge": "20G",
+            "color": "Pink",
+            "catheterMaterial": "FEP (Fluorinated Ethylene Propylene)",
+            "flowRate": "61 ml/min",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 50",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-iv-infusion-set",
+          "name": "BROMED IV Infusion Set",
+          "brand": "BROMED",
+          "description": "Gravity-fed IV infusion set with precision roller clamp for accurate flow control. Features air-vented spike, drip chamber with 20 drops/ml calibration, and standard Luer Lock connector.",
+          "image": "/images/products/iv-infusion/bromed-iv-infusion-set.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "dripRate": "20 drops/ml",
+            "tubeLength": "150cm",
+            "material": "Medical Grade PVC",
+            "spike": "Air-vented, universal",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 50",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-three-way-stopcock",
+          "name": "BROMED Three-Way Stopcock",
+          "brand": "BROMED",
+          "description": "Three-way stopcock for multiple IV line management. Smooth 360-degree rotation handle with clear directional markings. Lipid-resistant material suitable for all IV fluid types.",
+          "image": "/images/products/iv-infusion/three-way-stopcock.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "ports": "3-way with Luer Lock",
+            "rotation": "360 degrees",
+            "material": "Polycarbonate",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 50",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "cathy-iv-cannula-18g",
+          "name": "CATHY IV Cannula 18G",
+          "brand": "CATHY",
+          "description": "18-gauge IV cannula for high-flow fluid administration. Ideal for emergency settings, surgical procedures, and blood transfusions. Color-coded green hub for instant size identification.",
+          "image": "/images/products/iv-infusion/cathy-iv-cannula-18g.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "gauge": "18G",
+            "color": "Green",
+            "catheterMaterial": "FEP",
+            "flowRate": "103 ml/min",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 50",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-extension-tube",
+          "name": "BROMED IV Extension Tube",
+          "brand": "BROMED",
+          "description": "IV extension tube for added reach and flexibility in infusion setups. Features male and female Luer Lock connectors, transparent PVC tubing, and slide clamp for flow control.",
+          "image": "/images/products/iv-infusion/extension-tube.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "length": "30cm / 75cm / 150cm (variants)",
+            "material": "Medical Grade PVC",
+            "connector": "Luer Lock (M/F)",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 50",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "China"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "dental-items",
+      "name": "Dental Items",
+      "icon": "SmilePlus",
+      "description": "Comprehensive dental consumables and disposables including dental syringes, needles, saliva ejectors, cotton rolls, and impression trays. Supporting dental clinics and hospitals with reliable, hygienic products.",
+      "image": "/images/categories/dental-items.jpg",
+      "productCount": 15,
+      "products": [
+        {
+          "id": "bromed-dental-syringe-cartridge",
+          "name": "BROMED Dental Cartridge Syringe",
+          "brand": "BROMED",
+          "description": "Aspirating dental cartridge syringe for precise local anesthesia delivery. Stainless steel construction with comfortable thumb ring and finger grip. Accepts standard 1.8ml dental cartridges.",
+          "image": "/images/products/dental-items/dental-cartridge-syringe.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Aspirating",
+            "material": "Stainless Steel",
+            "cartridgeSize": "1.8ml standard",
+            "sterilization": "Autoclavable",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-dental-needle-27g",
+          "name": "BROMED Dental Needle 27G Short",
+          "brand": "BROMED",
+          "description": "27-gauge short dental needle for infiltration anesthesia. Ultra-sharp tri-bevel point for painless penetration. Pre-threaded hub for easy attachment to cartridge syringes.",
+          "image": "/images/products/dental-items/dental-needle-27g.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "gauge": "27G",
+            "length": "25mm (Short)",
+            "material": "Stainless Steel",
+            "hub": "Pre-threaded, color-coded",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 100",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-saliva-ejector",
+          "name": "BROMED Saliva Ejector",
+          "brand": "BROMED",
+          "description": "Disposable saliva ejector with flexible wire-reinforced tip for effective oral fluid removal during dental procedures. Soft, smooth tip for patient comfort.",
+          "image": "/images/products/dental-items/saliva-ejector.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Disposable",
+            "tip": "Wire-reinforced, flexible",
+            "material": "PVC",
+            "packaging": "Bag of 100",
+            "certification": "CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-dental-cotton-rolls",
+          "name": "BROMED Dental Cotton Rolls",
+          "brand": "BROMED",
+          "description": "High-absorbency dental cotton rolls for moisture control during procedures. Made from 100% pure cotton with consistent diameter for reliable performance.",
+          "image": "/images/products/dental-items/dental-cotton-rolls.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "#2 Medium (10mm x 38mm)",
+            "material": "100% Pure Cotton",
+            "absorbency": "High",
+            "packaging": "Bag of 1000",
+            "certification": "CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-impression-tray",
+          "name": "BROMED Disposable Impression Tray",
+          "brand": "BROMED",
+          "description": "Disposable perforated impression tray for dental impressions. Available in multiple sizes for upper and lower arches. Rigid plastic construction with perforations for material retention.",
+          "image": "/images/products/dental-items/impression-tray.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "S / M / L (Upper & Lower)",
+            "material": "Rigid Plastic",
+            "type": "Perforated, Disposable",
+            "packaging": "Bag of 12",
+            "certification": "CE Marked",
+            "origin": "China"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "respiratory-airway",
+      "name": "Respiratory / Airway Products",
+      "icon": "Wind",
+      "description": "Essential respiratory and airway management products including oxygen masks, nebulizer kits, endotracheal tubes, and suction catheters. Critical supplies for emergency medicine, anesthesia, and respiratory care.",
+      "image": "/images/categories/respiratory-airway.jpg",
+      "productCount": 20,
+      "products": [
+        {
+          "id": "bromed-oxygen-mask-adult",
+          "name": "BROMED Oxygen Mask (Adult)",
+          "brand": "BROMED",
+          "description": "Standard adult oxygen mask with adjustable nose clip and elastic headband. Transparent body for easy patient monitoring. Includes 2.1m oxygen tubing with universal connector.",
+          "image": "/images/products/respiratory-airway/oxygen-mask-adult.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "Adult",
+            "material": "Medical Grade PVC",
+            "tubing": "2.1m with universal connector",
+            "features": "Adjustable nose clip, elastic strap",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-nebulizer-kit",
+          "name": "BROMED Nebulizer Kit",
+          "brand": "BROMED",
+          "description": "Complete nebulizer kit with medication cup, mask, and tubing for aerosol drug delivery. Available in adult and pediatric sizes. Compatible with standard compressor nebulizers.",
+          "image": "/images/products/respiratory-airway/nebulizer-kit.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "Adult / Pediatric",
+            "capacity": "6ml medication cup",
+            "material": "Medical Grade PVC/PP",
+            "tubing": "2.1m",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-endotracheal-tube",
+          "name": "BROMED Endotracheal Tube",
+          "brand": "BROMED",
+          "description": "Cuffed endotracheal tube for airway management during general anesthesia and mechanical ventilation. Murphy eye design with high-volume low-pressure cuff for tracheal protection.",
+          "image": "/images/products/respiratory-airway/endotracheal-tube.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "3.0mm - 9.0mm (0.5mm increments)",
+            "type": "Cuffed, Murphy Eye",
+            "material": "Medical Grade PVC",
+            "cuff": "High-volume, low-pressure",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "Malaysia"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-suction-catheter",
+          "name": "BROMED Suction Catheter",
+          "brand": "BROMED",
+          "description": "Disposable suction catheter for airway secretion management. Smooth rounded tip with lateral eyes for efficient suction without mucosal trauma. Color-coded for size identification.",
+          "image": "/images/products/respiratory-airway/suction-catheter.png",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "6Fr - 18Fr",
+            "length": "50cm",
+            "material": "Medical Grade PVC",
+            "tip": "Rounded, atraumatic with lateral eyes",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-guedel-airway",
+          "name": "BROMED Guedel Oropharyngeal Airway",
+          "brand": "BROMED",
+          "description": "Oropharyngeal airway (OPA) for maintaining airway patency in unconscious patients. Color-coded sizes per ISO standard. Smooth, rounded edges for atraumatic insertion.",
+          "image": "/images/products/respiratory-airway/guedel-airway.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "000 - 5 (color-coded)",
+            "material": "Medical Grade Polypropylene",
+            "type": "Guedel/Berman",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "India"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "anesthesia",
+      "name": "Anesthesia Products",
+      "icon": "Activity",
+      "description": "Specialized anesthesia products including spinal needles, epidural kits, laryngeal mask airways, and breathing circuits. Supporting safe anesthesia delivery in operating rooms and critical care units.",
+      "image": "/images/categories/anesthesia.jpg",
+      "productCount": 16,
+      "products": [
+        {
+          "id": "bromed-spinal-needle-25g",
+          "name": "BROMED Spinal Needle 25G",
+          "brand": "BROMED",
+          "description": "25-gauge pencil-point spinal needle for subarachnoid block. Pencil-point design minimizes dural puncture trauma and reduces risk of post-dural puncture headache. Clear hub for CSF visualization.",
+          "image": "/images/products/anesthesia/spinal-needle-25g.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "gauge": "25G",
+            "length": "90mm",
+            "tip": "Pencil Point (Whitacre)",
+            "material": "Stainless Steel",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual sterile pack",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-lma-silicone",
+          "name": "BROMED Laryngeal Mask Airway",
+          "brand": "BROMED",
+          "description": "Silicone laryngeal mask airway (LMA) for supraglottic airway management. Reusable design with autoclavable material. Available in all standard sizes from neonatal to large adult.",
+          "image": "/images/products/anesthesia/lma-silicone.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "1.0 - 5.0",
+            "material": "Medical Grade Silicone",
+            "type": "Reusable (up to 40 autoclave cycles)",
+            "sterilization": "Autoclavable at 134°C",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-breathing-circuit",
+          "name": "BROMED Anesthesia Breathing Circuit",
+          "brand": "BROMED",
+          "description": "Coaxial anesthesia breathing circuit with expandable corrugated tubing. Features standard 22mm connectors compatible with all major anesthesia machines. Lightweight and kink-resistant.",
+          "image": "/images/products/anesthesia/breathing-circuit.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Coaxial",
+            "length": "1.5m / 1.8m (expandable)",
+            "connector": "22mm ISO standard",
+            "material": "Medical Grade PP/PE",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-epidural-kit",
+          "name": "BROMED Epidural Anesthesia Kit",
+          "brand": "BROMED",
+          "description": "Complete epidural anesthesia kit containing Tuohy needle, epidural catheter, filter, connector, and loss-of-resistance syringe. All components pre-assembled in sterile tray for efficient setup.",
+          "image": "/images/products/anesthesia/epidural-kit.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "needleGauge": "18G Tuohy",
+            "catheterSize": "20G",
+            "components": "Needle, catheter, filter, connector, LOR syringe",
+            "sterilization": "EO Sterilized",
+            "packaging": "Sterile procedure tray",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-face-mask-anesthesia",
+          "name": "BROMED Anesthesia Face Mask",
+          "brand": "BROMED",
+          "description": "Anatomical anesthesia face mask with inflatable cushion for optimal seal. Transparent body for visual monitoring. Compatible with standard anesthesia circuits.",
+          "image": "/images/products/anesthesia/face-mask-anesthesia.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "0 - 5 (Infant to Large Adult)",
+            "material": "Transparent PVC with air cushion",
+            "connector": "22mm ISO standard",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "China"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "gastroenterology",
+      "name": "Gastroenterology Products",
+      "icon": "Scan",
+      "description": "Gastroenterology devices including nasogastric tubes, feeding tubes, rectal catheters, and stomach tubes for enteral nutrition and gastrointestinal management across clinical settings.",
+      "image": "/images/categories/gastroenterology.jpg",
+      "productCount": 10,
+      "products": [
+        {
+          "id": "bromed-nasogastric-tube",
+          "name": "BROMED Nasogastric (Ryle's) Tube",
+          "brand": "BROMED",
+          "description": "Standard nasogastric tube for gastric decompression and enteral feeding. Radiopaque stripe for X-ray verification. Smooth rounded tip with multiple drainage eyes.",
+          "image": "/images/products/gastroenterology/nasogastric-tube.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "6Fr - 18Fr",
+            "length": "105cm / 125cm",
+            "material": "Medical Grade PVC",
+            "features": "Radiopaque, atraumatic tip",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-feeding-tube",
+          "name": "BROMED Infant Feeding Tube",
+          "brand": "BROMED",
+          "description": "Soft, flexible infant feeding tube with closed distal tip and lateral eyes. Designed for neonatal and pediatric enteral feeding with minimal mucosal irritation.",
+          "image": "/images/products/gastroenterology/feeding-tube.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "4Fr - 10Fr",
+            "length": "40cm / 50cm",
+            "material": "Medical Grade PVC",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-rectal-tube",
+          "name": "BROMED Rectal Catheter",
+          "brand": "BROMED",
+          "description": "Disposable rectal catheter for flatus drainage and rectal irrigation. Smooth rounded closed tip with lateral drainage eyes for effective use.",
+          "image": "/images/products/gastroenterology/rectal-tube.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "18Fr - 30Fr",
+            "length": "40cm",
+            "material": "Medical Grade PVC",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-stomach-tube",
+          "name": "BROMED Stomach Tube (Levin)",
+          "brand": "BROMED",
+          "description": "Large-bore stomach tube for gastric lavage and aspiration. Clear PVC construction with centimeter markings for accurate placement depth monitoring.",
+          "image": "/images/products/gastroenterology/stomach-tube.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "24Fr - 36Fr",
+            "length": "125cm",
+            "material": "Medical Grade PVC",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "urology",
+      "name": "Urology Products",
+      "icon": "Beaker",
+      "description": "Complete range of urological products including Foley catheters, urine collection bags, urethral catheters, and catheterization kits for effective urinary management in clinical and home care settings.",
+      "image": "/images/categories/urology.jpg",
+      "productCount": 14,
+      "products": [
+        {
+          "id": "bromed-foley-catheter-2way",
+          "name": "BROMED 2-Way Foley Catheter",
+          "brand": "BROMED",
+          "description": "Two-way Foley catheter with silicone-coated latex construction for extended indwelling use. Smooth tip with large drainage eyes. Standard balloon with 5-30ml capacity.",
+          "image": "/images/products/urology/foley-catheter-2way.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "8Fr - 24Fr",
+            "type": "2-Way, Silicone Coated Latex",
+            "balloon": "5-30ml",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual sterile pack",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-urine-bag-2000ml",
+          "name": "BROMED Urine Collection Bag 2000ml",
+          "brand": "BROMED",
+          "description": "2000ml capacity urine collection bag with anti-reflux valve and T-tap drainage outlet. Graduated markings for accurate output monitoring. Hook hanger for bedside attachment.",
+          "image": "/images/products/urology/urine-bag-2000ml.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "2000ml",
+            "features": "Anti-reflux valve, T-tap outlet",
+            "material": "Medical Grade PVC",
+            "tubing": "110cm",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-nelaton-catheter",
+          "name": "BROMED Nelaton Catheter",
+          "brand": "BROMED",
+          "description": "Disposable Nelaton catheter for intermittent urinary catheterization. Smooth rounded closed tip with two lateral drainage eyes for atraumatic insertion and effective drainage.",
+          "image": "/images/products/urology/nelaton-catheter.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "6Fr - 18Fr",
+            "length": "40cm",
+            "material": "Medical Grade PVC",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-urine-bag-leg",
+          "name": "BROMED Leg Urine Bag 750ml",
+          "brand": "BROMED",
+          "description": "Compact 750ml leg urine bag for ambulatory patients. Discreet design with adjustable fabric straps for thigh or calf attachment. Non-return valve prevents backflow.",
+          "image": "/images/products/urology/urine-bag-leg.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "750ml",
+            "attachment": "Fabric straps (adjustable)",
+            "features": "Non-return valve, bottom outlet",
+            "material": "Medical Grade PVC",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "gynecology",
+      "name": "Gynecology Products",
+      "icon": "Heart",
+      "description": "Gynecological disposables and devices including vaginal speculums, uterine sounds, IUD inserters, and pap smear kits for obstetric and gynecological care in hospitals and clinics.",
+      "image": "/images/categories/gynecology.jpg",
+      "productCount": 8,
+      "products": [
+        {
+          "id": "bromed-vaginal-speculum",
+          "name": "BROMED Disposable Vaginal Speculum",
+          "brand": "BROMED",
+          "description": "Disposable vaginal speculum with screw-lock mechanism for secure positioning. Smooth, rounded edges for patient comfort. Transparent for visual examination.",
+          "image": "/images/products/gynecology/vaginal-speculum.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "S / M / L",
+            "material": "Medical Grade PS/ABS",
+            "type": "Graves type, screw-lock",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual pack",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-umbilical-cord-clamp",
+          "name": "BROMED Umbilical Cord Clamp",
+          "brand": "BROMED",
+          "description": "Disposable umbilical cord clamp with self-locking mechanism. Designed for secure clamping of the umbilical cord post-delivery. Atraumatic design prevents cord damage.",
+          "image": "/images/products/gynecology/umbilical-cord-clamp.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "material": "Medical Grade Polyamide",
+            "type": "Self-locking, disposable",
+            "sterilization": "EO Sterilized",
+            "packaging": "Box of 100",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-episiotomy-scissors",
+          "name": "BROMED Episiotomy Scissors",
+          "brand": "BROMED",
+          "description": "Surgical-grade episiotomy scissors for obstetric procedures. Angled blade design for precise cutting. Available in disposable and reusable stainless steel variants.",
+          "image": "/images/products/gynecology/episiotomy-scissors.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "material": "Stainless Steel",
+            "type": "Angled blade",
+            "length": "18cm",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-pap-smear-kit",
+          "name": "BROMED Pap Smear Collection Kit",
+          "brand": "BROMED",
+          "description": "Complete pap smear kit including cytobrush, spatula, slides, and fixative spray. Everything needed for cervical screening in a single sterile package.",
+          "image": "/images/products/gynecology/pap-smear-kit.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "contents": "Cytobrush, Spatula, 2x Slides, Fixative",
+            "packaging": "Sterile procedure kit",
+            "sterilization": "EO Sterilized",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "sterilization-cssd",
+      "name": "Sterilization / CSSD Supplies",
+      "icon": "ShieldCheck",
+      "description": "Professional sterilization and central sterile supply department products including autoclaves, sterilization wraps, chemical indicators, biological indicators, and pouches for infection control compliance.",
+      "image": "/images/categories/sterilization-cssd.jpg",
+      "productCount": 18,
+      "products": [
+        {
+          "id": "sturdy-autoclave-22l",
+          "name": "STURDY 22L Table-Top Autoclave",
+          "brand": "STURDY",
+          "description": "22-liter fully automatic table-top autoclave with class B vacuum cycle. Digital control panel with multiple sterilization programs. Built-in printer for cycle documentation.",
+          "image": "/images/products/sterilization-cssd/sturdy-autoclave-22l.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "22 Liters",
+            "class": "Class B (pre-vacuum)",
+            "programs": "6 automatic cycles",
+            "power": "220V / 2.2kW",
+            "features": "Digital display, built-in printer",
+            "certification": "CE Marked, EN 13060",
+            "origin": "Taiwan"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-sterilization-pouch",
+          "name": "BROMED Self-Seal Sterilization Pouch",
+          "brand": "BROMED",
+          "description": "Self-sealing sterilization pouches with integrated chemical indicator. Medical grade paper/film construction for steam and EO sterilization. Clear view panel for content identification.",
+          "image": "/images/products/sterilization-cssd/sterilization-pouch.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "57x100mm to 305x430mm (multiple sizes)",
+            "indicator": "Integrated chemical indicator (Class 1)",
+            "compatibility": "Steam, EO",
+            "material": "Medical paper/film laminate",
+            "packaging": "Box of 200",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-sterilization-wrap",
+          "name": "BROMED SMS Sterilization Wrap",
+          "brand": "BROMED",
+          "description": "SMS (Spunbond-Meltblown-Spunbond) sterilization wrap for instrument trays and surgical packs. Excellent bacterial barrier properties with good breathability for effective sterilization.",
+          "image": "/images/products/sterilization-cssd/sterilization-wrap.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "60x60cm to 150x150cm",
+            "material": "SMS Non-woven",
+            "weight": "60 GSM",
+            "color": "Blue / Green",
+            "compatibility": "Steam, EO, Plasma",
+            "packaging": "Pack of 100 sheets",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-chemical-indicator",
+          "name": "BROMED Chemical Indicator Tape",
+          "brand": "BROMED",
+          "description": "Class 1 chemical indicator tape for autoclaved packs. Clear color change from beige to dark brown/black indicates exposure to steam sterilization process.",
+          "image": "/images/products/sterilization-cssd/chemical-indicator-tape.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Class 1 (Process Indicator)",
+            "width": "19mm",
+            "length": "50m per roll",
+            "colorChange": "Beige → Dark Brown",
+            "compatibility": "Steam (121°C / 134°C)",
+            "packaging": "Individual roll",
+            "certification": "ISO 11140-1"
+          },
+          "featured": true
+        },
+        {
+          "id": "icanclave-sterilizer-45l",
+          "name": "ICAN CLAVE 45L Vertical Autoclave",
+          "brand": "ICAN CLAVE",
+          "description": "45-liter vertical pressure steam sterilizer for clinics and small hospitals. Stainless steel chamber with automatic pressure control and safety interlock system.",
+          "image": "/images/products/sterilization-cssd/icanclave-45l.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "45 Liters",
+            "type": "Vertical, Pressure Steam",
+            "chamber": "Stainless Steel",
+            "temperature": "121°C - 134°C",
+            "power": "220V",
+            "features": "Auto pressure control, safety interlock",
+            "certification": "CE Marked",
+            "origin": "China"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "wound-care-dressing",
+      "name": "Wound Care / Dressing",
+      "icon": "Cross",
+      "description": "Advanced wound care products including adhesive bandages, gauze pads, surgical tapes, wound dressings, and cotton products for effective wound management from primary care to surgical applications.",
+      "image": "/images/categories/wound-care-dressing.jpg",
+      "productCount": 22,
+      "products": [
+        {
+          "id": "bromed-gauze-swab-sterile",
+          "name": "BROMED Sterile Gauze Swab",
+          "brand": "BROMED",
+          "description": "Sterile gauze swab made from 100% cotton with 8-ply construction. High absorbency for wound cleaning and dressing. X-ray detectable thread available for surgical use.",
+          "image": "/images/products/wound-care-dressing/gauze-swab-sterile.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "10cm x 10cm (4\" x 4\")",
+            "ply": "8-ply",
+            "material": "100% Cotton",
+            "sterilization": "Gamma / EO Sterilized",
+            "packaging": "Pack of 5 (sterile)",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-surgical-tape",
+          "name": "BROMED Microporous Surgical Tape",
+          "brand": "BROMED",
+          "description": "Microporous surgical tape for sensitive skin. Gentle adhesive with excellent breathability. Tears easily by hand without scissors. Hypoallergenic and latex-free.",
+          "image": "/images/products/wound-care-dressing/surgical-tape.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "widths": "1.25cm / 2.5cm / 5cm",
+            "length": "9.1m per roll",
+            "material": "Non-woven microporous",
+            "adhesive": "Hypoallergenic, latex-free",
+            "color": "White / Skin tone",
+            "packaging": "Box of 12 rolls",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-elastic-bandage",
+          "name": "BROMED Elastic Crepe Bandage",
+          "brand": "BROMED",
+          "description": "High-stretch elastic crepe bandage for compression and support. Washable and reusable with consistent elasticity. Includes fastening clips.",
+          "image": "/images/products/wound-care-dressing/elastic-bandage.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "widths": "5cm / 7.5cm / 10cm / 15cm",
+            "length": "4.5m (stretched)",
+            "material": "Cotton/Elastane blend",
+            "features": "Washable, reusable, clips included",
+            "packaging": "Individual roll",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-adhesive-bandage",
+          "name": "BROMED Adhesive Wound Plaster",
+          "brand": "BROMED",
+          "description": "Flexible adhesive wound plaster with absorbent non-stick pad. Waterproof and breathable backing for daily wound protection. Available in assorted sizes.",
+          "image": "/images/products/wound-care-dressing/adhesive-bandage.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "Assorted (Standard, Junior, Large)",
+            "material": "PE/Fabric backing with absorbent pad",
+            "features": "Waterproof, breathable, hypoallergenic",
+            "packaging": "Box of 100 assorted",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-cotton-wool",
+          "name": "BROMED Absorbent Cotton Wool",
+          "brand": "BROMED",
+          "description": "Pure white absorbent cotton wool for wound cleaning, padding, and general medical use. Made from 100% natural cotton processed to pharmacopoeia standards.",
+          "image": "/images/products/wound-care-dressing/cotton-wool.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "weights": "100g / 250g / 500g rolls",
+            "material": "100% Cotton",
+            "grade": "Pharmacopoeia Grade (BP/USP)",
+            "packaging": "Polybag wrapped",
+            "certification": "CE Marked"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "surgery-products",
+      "name": "Surgery Products",
+      "icon": "Scissors",
+      "description": "Essential surgical products including surgical blades, disposable scalpels, surgical drapes, gowns, and procedure packs for sterile surgical environments in operating theatres.",
+      "image": "/images/categories/surgery-products.jpg",
+      "productCount": 16,
+      "products": [
+        {
+          "id": "bromed-surgical-blade",
+          "name": "BROMED Surgical Blade (Carbon Steel)",
+          "brand": "BROMED",
+          "description": "High-carbon steel surgical blade individually foil-wrapped for sterility. Precision-ground cutting edge for clean incisions. Available in all standard blade sizes.",
+          "image": "/images/products/surgery-products/surgical-blade.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "No. 10, 11, 12, 15, 20, 22, 23, 24",
+            "material": "High Carbon Steel",
+            "sterilization": "Gamma Sterilized",
+            "packaging": "Box of 100 (individually foil-wrapped)",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-surgical-gown-sms",
+          "name": "BROMED Disposable Surgical Gown",
+          "brand": "BROMED",
+          "description": "AAMI Level 2 disposable surgical gown with reinforced critical zones. SMS non-woven fabric with knitted cuffs. Full back coverage with tie closures.",
+          "image": "/images/products/surgery-products/surgical-gown-sms.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "M / L / XL / XXL",
+            "material": "SMS Non-woven (45 GSM)",
+            "level": "AAMI Level 2",
+            "features": "Reinforced front/sleeves, knitted cuffs",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual sterile pack",
+            "certification": "ISO 13485, CE Marked, EN 13795"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-surgical-drape",
+          "name": "BROMED Surgical Drape Sheet",
+          "brand": "BROMED",
+          "description": "Disposable surgical drape for creating sterile field during procedures. Fluid-resistant non-woven material with optional adhesive strip for secure positioning.",
+          "image": "/images/products/surgery-products/surgical-drape.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "75x90cm / 100x150cm / 150x200cm",
+            "material": "SMS Non-woven",
+            "features": "Fluid-resistant, optional adhesive strip",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual sterile pack",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-disposable-scalpel",
+          "name": "BROMED Disposable Safety Scalpel",
+          "brand": "BROMED",
+          "description": "Single-use safety scalpel with retractable blade mechanism. Ergonomic handle for precision control. Blade retracts and locks after use for safe disposal.",
+          "image": "/images/products/surgery-products/disposable-scalpel.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "blades": "No. 10, 11, 15, 22, 23",
+            "material": "Carbon steel blade, PP handle",
+            "safety": "Retractable blade with lock",
+            "sterilization": "Gamma Sterilized",
+            "packaging": "Box of 10",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "sutures",
+      "name": "Sutures",
+      "icon": "GitBranch",
+      "description": "Comprehensive suture range from SMI Belgium including absorbable and non-absorbable surgical sutures with various needle configurations. Trusted by surgeons worldwide for reliable wound closure.",
+      "image": "/images/categories/sutures.jpg",
+      "productCount": 20,
+      "products": [
+        {
+          "id": "smi-polyglycolic-acid-suture",
+          "name": "SMI Polyglycolic Acid (PGA) Suture",
+          "brand": "SMI Belgium",
+          "description": "Absorbable braided suture made from polyglycolic acid. Predictable absorption profile with excellent knot security. Smooth passage through tissue with minimal drag.",
+          "image": "/images/products/sutures/pga-suture.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Absorbable, Braided",
+            "material": "Polyglycolic Acid",
+            "absorption": "56-70 days",
+            "sizes": "USP 6/0 to 2",
+            "needles": "Round body, cutting, reverse cutting",
+            "coating": "Polyglactin coating",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "Belgium"
+          },
+          "featured": true
+        },
+        {
+          "id": "smi-silk-suture",
+          "name": "SMI Silk Suture (Non-Absorbable)",
+          "brand": "SMI Belgium",
+          "description": "Non-absorbable braided silk suture with excellent handling and knot-tying properties. The gold standard for general closure applications. Black dyed for optimal visibility.",
+          "image": "/images/products/sutures/silk-suture.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Non-Absorbable, Braided",
+            "material": "Natural Silk (black dyed)",
+            "sizes": "USP 6/0 to 2",
+            "needles": "Round body, cutting",
+            "features": "Excellent knot security, smooth handling",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "Belgium"
+          },
+          "featured": true
+        },
+        {
+          "id": "smi-nylon-suture",
+          "name": "SMI Nylon Monofilament Suture",
+          "brand": "SMI Belgium",
+          "description": "Non-absorbable nylon monofilament suture for skin closure and microsurgery. Excellent elasticity and memory with minimal tissue reaction. Blue or black dyed for visibility.",
+          "image": "/images/products/sutures/nylon-suture.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Non-Absorbable, Monofilament",
+            "material": "Polyamide (Nylon 6/6)",
+            "sizes": "USP 10/0 to 2",
+            "needles": "Cutting, reverse cutting, spatula",
+            "features": "High elasticity, low tissue reactivity",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "Belgium"
+          },
+          "featured": true
+        },
+        {
+          "id": "smi-chromic-catgut",
+          "name": "SMI Chromic Catgut Suture",
+          "brand": "SMI Belgium",
+          "description": "Absorbable chromic catgut suture for general soft tissue closure. Chromium salt treatment extends absorption time and reduces tissue reaction compared to plain catgut.",
+          "image": "/images/products/sutures/chromic-catgut.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Absorbable, Monofilament",
+            "material": "Chromic Catgut (bovine)",
+            "absorption": "90 days",
+            "sizes": "USP 6/0 to 3",
+            "needles": "Round body, cutting",
+            "sterilization": "Gamma Sterilized",
+            "certification": "ISO 13485, CE Marked",
+            "origin": "Belgium"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "orthopaedic",
+      "name": "Orthopaedic Products",
+      "icon": "Bone",
+      "description": "Orthopaedic support and rehabilitation products including elastic braces, splints, cervical collars, walking aids, and compression stockings for musculoskeletal care and patient mobility.",
+      "image": "/images/categories/orthopaedic.jpg",
+      "productCount": 24,
+      "products": [
+        {
+          "id": "dyna-knee-support",
+          "name": "DYNA Knee Support (Elastic)",
+          "brand": "DYNA",
+          "description": "Tubular elastic knee support for mild to moderate knee pain and instability. Four-way stretch fabric provides uniform compression. Comfortable for extended wear during daily activities.",
+          "image": "/images/products/orthopaedic/dyna-knee-support.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "S / M / L / XL / XXL",
+            "material": "Nylon/Spandex blend",
+            "type": "Tubular elastic, pull-on",
+            "features": "Four-way stretch, breathable",
+            "packaging": "Individual box",
+            "certification": "CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "dyna-cervical-collar",
+          "name": "DYNA Soft Cervical Collar",
+          "brand": "DYNA",
+          "description": "Soft foam cervical collar for mild neck pain and support. Anatomically contoured design with chin support. Adjustable velcro closure for custom fit.",
+          "image": "/images/products/orthopaedic/dyna-cervical-collar.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "S / M / L",
+            "material": "Polyurethane foam with stockinette cover",
+            "closure": "Velcro",
+            "features": "Anatomical contour, chin support",
+            "packaging": "Individual box",
+            "certification": "CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "dyna-ankle-brace",
+          "name": "DYNA Ankle Brace with Stabilizer",
+          "brand": "DYNA",
+          "description": "Ankle brace with lateral stabilizer straps for moderate ankle sprains and instability. Lace-up design with figure-8 strapping for adjustable support levels.",
+          "image": "/images/products/orthopaedic/dyna-ankle-brace.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "S / M / L / XL",
+            "material": "Nylon with lateral stabilizers",
+            "closure": "Lace-up with figure-8 straps",
+            "features": "Bilateral stabilizers, breathable lining",
+            "packaging": "Individual box",
+            "certification": "CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        },
+        {
+          "id": "dyna-lumbar-support",
+          "name": "DYNA Lumbar Sacral Support Belt",
+          "brand": "DYNA",
+          "description": "Lumbar sacral support belt with flexible stays for lower back pain management. Broad elastic design with double-pull tension straps for adjustable compression.",
+          "image": "/images/products/orthopaedic/dyna-lumbar-support.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "S / M / L / XL / XXL",
+            "width": "25cm (10 inch)",
+            "material": "Elastic with flexible posterior stays",
+            "closure": "Velcro with double-pull straps",
+            "features": "Flexible stays, adjustable compression",
+            "packaging": "Individual box",
+            "certification": "CE Marked",
+            "origin": "India"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "diagnostics",
+      "name": "Diagnostic Products",
+      "icon": "Stethoscope",
+      "description": "Diagnostic instruments and devices including stethoscopes, blood pressure monitors, pulse oximeters, thermometers, and ECG machines from leading manufacturers for accurate patient assessment.",
+      "image": "/images/categories/diagnostics.jpg",
+      "productCount": 12,
+      "products": [
+        {
+          "id": "nanoom-patient-monitor",
+          "name": "NANOOM Heartplus Patient Monitor",
+          "brand": "NANOOM HEARTPLUS",
+          "description": "Multi-parameter patient monitor with 12.1-inch color TFT display. Monitors ECG, SpO2, NIBP, temperature, and respiration. Portable design suitable for bedside, transport, and emergency use.",
+          "image": "/images/products/diagnostics/nanoom-patient-monitor.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "display": "12.1 inch Color TFT",
+            "parameters": "ECG, SpO2, NIBP, Temp, Resp",
+            "battery": "Built-in rechargeable (4 hours)",
+            "data": "72-hour trend storage",
+            "connectivity": "USB, LAN",
+            "certification": "CE Marked, KFDA",
+            "origin": "Korea"
+          },
+          "featured": true
+        },
+        {
+          "id": "aspel-ecg-machine",
+          "name": "ASPEL AsCARD MrGreen ECG",
+          "brand": "ASPEL",
+          "description": "12-lead resting ECG machine with automatic interpretation. High-resolution thermal printer for clear ECG tracings. Lightweight and portable for clinic and hospital use.",
+          "image": "/images/products/diagnostics/aspel-ecg-machine.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "channels": "12-lead",
+            "display": "7 inch Color LCD",
+            "printer": "Built-in thermal (210mm paper)",
+            "interpretation": "Automatic with manual override",
+            "storage": "Internal memory + USB export",
+            "certification": "CE Marked, ISO 13485",
+            "origin": "Poland"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-pulse-oximeter",
+          "name": "BROMED Fingertip Pulse Oximeter",
+          "brand": "BROMED",
+          "description": "Compact fingertip pulse oximeter for SpO2 and pulse rate monitoring. OLED display with multi-directional readout. One-button operation with auto power-off.",
+          "image": "/images/products/diagnostics/pulse-oximeter.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "parameters": "SpO2, Pulse Rate",
+            "display": "OLED, dual-color",
+            "accuracy": "SpO2: ±2%, PR: ±1 bpm",
+            "battery": "2x AAA (30 hours continuous)",
+            "features": "Auto power-off, multi-directional display",
+            "certification": "CE Marked, FDA 510(k)",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-bp-monitor-digital",
+          "name": "BROMED Digital Blood Pressure Monitor",
+          "brand": "BROMED",
+          "description": "Automatic digital blood pressure monitor with arm cuff. Large LCD display showing systolic, diastolic pressure and pulse rate. Memory storage for tracking readings over time.",
+          "image": "/images/products/diagnostics/bp-monitor-digital.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Automatic, Arm Cuff",
+            "display": "Large LCD",
+            "memory": "120 readings (2 users x 60)",
+            "cuffSize": "22-42cm (universal)",
+            "accuracy": "±3 mmHg",
+            "power": "4x AA batteries / USB",
+            "certification": "CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "laboratory",
+      "name": "Laboratory Items",
+      "icon": "FlaskConical",
+      "description": "Laboratory consumables and supplies including specimen containers, blood collection tubes, pipettes, microscope slides, and cover slips for clinical and research laboratories.",
+      "image": "/images/categories/laboratory.jpg",
+      "productCount": 14,
+      "products": [
+        {
+          "id": "bromed-specimen-container",
+          "name": "BROMED Specimen Container (Urine)",
+          "brand": "BROMED",
+          "description": "Sterile urine specimen container with screw cap. Wide mouth for easy collection. Graduated markings for volume measurement. Individually wrapped for sterility.",
+          "image": "/images/products/laboratory/specimen-container.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "60ml / 120ml",
+            "material": "Polypropylene",
+            "closure": "Screw cap, leak-proof",
+            "sterilization": "Gamma Sterilized",
+            "packaging": "Individual wrap",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-blood-collection-tube",
+          "name": "BROMED Vacuum Blood Collection Tube",
+          "brand": "BROMED",
+          "description": "Vacuum blood collection tubes for venipuncture. Color-coded caps per international standard for different additives. Precise vacuum for accurate draw volume.",
+          "image": "/images/products/laboratory/blood-collection-tube.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "volumes": "2ml / 3ml / 4ml / 5ml / 7ml",
+            "types": "EDTA (purple), Plain (red), Citrate (blue), Heparin (green)",
+            "material": "PET plastic",
+            "closure": "Rubber stopper, color-coded",
+            "packaging": "Box of 100",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-microscope-slide",
+          "name": "BROMED Microscope Slides",
+          "brand": "BROMED",
+          "description": "High-quality glass microscope slides with ground edges and frosted writing area. Uniform thickness for consistent focusing. Suitable for routine and research microscopy.",
+          "image": "/images/products/laboratory/microscope-slide.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "25.4 x 76.2mm (1\" x 3\")",
+            "thickness": "1.0-1.2mm",
+            "material": "Soda-lime glass",
+            "edges": "Ground, 90° corners",
+            "features": "Frosted writing area",
+            "packaging": "Box of 50/72",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-pipette-transfer",
+          "name": "BROMED Transfer Pipette (Pasteur)",
+          "brand": "BROMED",
+          "description": "Disposable polyethylene transfer pipette for liquid handling in laboratory settings. Integrated bulb and stem design. Graduated markings for approximate volume measurement.",
+          "image": "/images/products/laboratory/pipette-transfer.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "3ml (1ml graduated)",
+            "material": "Low-density Polyethylene",
+            "type": "Integral bulb, non-sterile",
+            "packaging": "Bag of 500",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "first-aid",
+      "name": "First Aid Kits & Devices",
+      "icon": "Cross",
+      "description": "Comprehensive first aid solutions including pre-packed first aid kits, emergency devices, CPR masks, and safety equipment for workplaces, vehicles, schools, and homes.",
+      "image": "/images/categories/first-aid.jpg",
+      "productCount": 10,
+      "products": [
+        {
+          "id": "bromed-first-aid-kit-office",
+          "name": "BROMED Office First Aid Kit",
+          "brand": "BROMED",
+          "description": "Comprehensive office first aid kit in durable wall-mountable case. Contains bandages, gauze, antiseptic wipes, scissors, tweezers, and cold pack. Suitable for 25-50 persons.",
+          "image": "/images/products/first-aid/first-aid-kit-office.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "25-50 persons",
+            "contents": "50+ items",
+            "case": "ABS plastic, wall-mountable",
+            "compliance": "UAE MOH guidelines",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-cpr-mask",
+          "name": "BROMED CPR Pocket Mask",
+          "brand": "BROMED",
+          "description": "CPR pocket resuscitation mask with one-way valve for safe mouth-to-mask ventilation. Transparent body for visual monitoring. Comes in compact carrying case.",
+          "image": "/images/products/first-aid/cpr-mask.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Pocket mask with one-way valve",
+            "material": "Transparent medical silicone",
+            "features": "O2 inlet, head strap, carrying case",
+            "sizes": "Adult (fits most adults)",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-first-aid-kit-vehicle",
+          "name": "BROMED Vehicle First Aid Kit",
+          "brand": "BROMED",
+          "description": "Compact vehicle first aid kit designed for cars and commercial vehicles. Nylon carry bag with essential supplies for roadside emergencies. Includes reflective triangle marker.",
+          "image": "/images/products/first-aid/first-aid-kit-vehicle.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "5-10 persons",
+            "contents": "30+ items",
+            "case": "Nylon carry bag",
+            "extras": "Reflective triangle, emergency blanket",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-emergency-blanket",
+          "name": "BROMED Emergency Foil Blanket",
+          "brand": "BROMED",
+          "description": "Lightweight emergency thermal blanket made from aluminized polyester film. Retains up to 90% of body heat. Compact folded size for easy storage in first aid kits.",
+          "image": "/images/products/first-aid/emergency-blanket.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "210 x 160cm (unfolded)",
+            "material": "Aluminized Polyester (12 micron)",
+            "heatRetention": "Up to 90%",
+            "weight": "55g",
+            "packaging": "Vacuum-sealed, compact",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "stainless-steel-instruments",
+      "name": "Stainless Steel Instruments",
+      "icon": "Wrench",
+      "description": "Professional-grade stainless steel surgical instruments and hollowware including forceps, scissors, retractors, kidney trays, and instrument trays for surgical and clinical use.",
+      "image": "/images/categories/stainless-steel-instruments.jpg",
+      "productCount": 30,
+      "products": [
+        {
+          "id": "bromed-mayo-scissors",
+          "name": "BROMED Mayo Scissors",
+          "brand": "BROMED",
+          "description": "Heavy-duty Mayo scissors for cutting sutures and tough tissue. Available in straight and curved blade configurations. German-pattern design with finger ring handles.",
+          "image": "/images/products/stainless-steel-instruments/mayo-scissors.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "length": "14cm / 17cm / 20cm",
+            "blade": "Straight / Curved",
+            "material": "Surgical Grade Stainless Steel",
+            "finish": "Satin / Mirror",
+            "sterilization": "Autoclavable",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-kidney-tray",
+          "name": "BROMED Kidney Tray (Stainless Steel)",
+          "brand": "BROMED",
+          "description": "Standard kidney-shaped tray for instrument holding, wound dressing, and general clinical use. Heavy-gauge stainless steel construction for durability. Autoclavable for repeated sterilization.",
+          "image": "/images/products/stainless-steel-instruments/kidney-tray.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "6\" / 8\" / 10\" / 12\"",
+            "material": "304 Stainless Steel",
+            "gauge": "Heavy gauge (0.5mm)",
+            "finish": "Polished",
+            "sterilization": "Autoclavable",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-artery-forceps",
+          "name": "BROMED Artery Forceps (Halsted)",
+          "brand": "BROMED",
+          "description": "Halsted mosquito artery forceps for clamping small blood vessels. Fine serrated jaws with positive-lock ratchet. Precision instrument for delicate hemostasis.",
+          "image": "/images/products/stainless-steel-instruments/artery-forceps.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "length": "12.5cm",
+            "jaw": "Straight / Curved, fine serrated",
+            "material": "Surgical Grade Stainless Steel",
+            "lock": "Box-lock ratchet",
+            "sterilization": "Autoclavable",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-instrument-tray-lid",
+          "name": "BROMED Instrument Tray with Lid",
+          "brand": "BROMED",
+          "description": "Rectangular instrument tray with perforated lid for organized instrument storage and sterilization. Polished stainless steel construction. Available in multiple sizes.",
+          "image": "/images/products/stainless-steel-instruments/instrument-tray-lid.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "8x6x2\" / 10x8x2\" / 12x8x2\" / 14x10x3\"",
+            "material": "304 Stainless Steel",
+            "lid": "Perforated for steam penetration",
+            "sterilization": "Autoclavable",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "medical-equipment",
+      "name": "Medical Equipment",
+      "icon": "Monitor",
+      "description": "Essential medical equipment including suction machines, nebulizer compressors, examination lights, weighing scales, and height measurement systems for clinics and hospitals.",
+      "image": "/images/categories/medical-equipment.jpg",
+      "productCount": 12,
+      "products": [
+        {
+          "id": "bromed-suction-machine",
+          "name": "BROMED Portable Suction Machine",
+          "brand": "BROMED",
+          "description": "Portable electric suction machine for airway suctioning and wound drainage. Oil-free piston pump with adjustable vacuum pressure. Includes collection jar and suction tubing.",
+          "image": "/images/products/medical-equipment/suction-machine.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "vacuum": "0 to -80 kPa (adjustable)",
+            "flowRate": "20 L/min",
+            "jar": "1000ml (autoclavable)",
+            "pump": "Oil-free piston",
+            "power": "220V AC / rechargeable battery option",
+            "certification": "CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-nebulizer-compressor",
+          "name": "BROMED Compressor Nebulizer",
+          "brand": "BROMED",
+          "description": "Piston compressor nebulizer for aerosol drug delivery. Quiet operation with efficient medication atomization. Includes adult and pediatric masks, mouthpiece, and extra filters.",
+          "image": "/images/products/medical-equipment/nebulizer-compressor.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "type": "Piston compressor",
+            "nebulizationRate": "0.2 ml/min",
+            "particleSize": "< 5μm (MMAD)",
+            "noiseLevel": "< 55 dB",
+            "accessories": "Adult/pediatric masks, mouthpiece, filters",
+            "certification": "CE Marked",
+            "origin": "China"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-examination-light",
+          "name": "BROMED LED Examination Light",
+          "brand": "BROMED",
+          "description": "Mobile LED examination light with flexible gooseneck and stable rolling base. High CRI LED for accurate color rendering during examination. Adjustable brightness levels.",
+          "image": "/images/products/medical-equipment/examination-light.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "light": "LED, CRI > 90",
+            "brightness": "50,000 lux (adjustable)",
+            "arm": "Flexible gooseneck",
+            "base": "5-castor rolling base",
+            "power": "220V AC",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-weighing-scale",
+          "name": "BROMED Digital Adult Weighing Scale",
+          "brand": "BROMED",
+          "description": "Professional digital weighing scale with height rod for BMI calculation. Large platform with non-slip surface. LCD display with print output option.",
+          "image": "/images/products/medical-equipment/weighing-scale.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "300 kg",
+            "accuracy": "±100g",
+            "heightRod": "60-200cm",
+            "display": "LCD with BMI calculation",
+            "platform": "Non-slip, 350x300mm",
+            "power": "AC adapter / batteries",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "medical-furniture",
+      "name": "Medical Furniture & Rehabilitation",
+      "icon": "Armchair",
+      "description": "Hospital and clinic furniture including examination couches, hospital beds, instrument trolleys, IV stands, wheelchairs, and walking aids for patient care and facility operations.",
+      "image": "/images/categories/medical-furniture.jpg",
+      "productCount": 18,
+      "products": [
+        {
+          "id": "bromed-examination-couch",
+          "name": "BROMED Examination Couch",
+          "brand": "BROMED",
+          "description": "Standard examination couch with adjustable backrest. Chrome-plated steel frame with synthetic leather upholstery. Includes paper roll holder and storage shelf below.",
+          "image": "/images/products/medical-furniture/examination-couch.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "dimensions": "190 x 60 x 80cm",
+            "backrest": "Adjustable (0-45°)",
+            "frame": "Chrome-plated steel",
+            "upholstery": "Synthetic leather, easy-clean",
+            "capacity": "200 kg",
+            "features": "Paper roll holder, storage shelf",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-wheelchair-standard",
+          "name": "BROMED Standard Wheelchair",
+          "brand": "BROMED",
+          "description": "Manual wheelchair with folding frame for easy transport and storage. Padded armrests and swing-away footrests. Solid rear wheels with pneumatic tires for smooth rolling.",
+          "image": "/images/products/medical-furniture/wheelchair-standard.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "seatWidth": "18\" / 20\"",
+            "frame": "Steel, chrome-plated, folding",
+            "wheels": "24\" rear (pneumatic), 8\" front (solid)",
+            "capacity": "120 kg",
+            "features": "Folding, swing-away footrests, desk armrests",
+            "weight": "17 kg",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-iv-stand",
+          "name": "BROMED IV Drip Stand",
+          "brand": "BROMED",
+          "description": "Stainless steel IV drip stand with 5-castor base for stability. Adjustable height with 4-hook top for multiple IV bags. Easy to clean and move between patient beds.",
+          "image": "/images/products/medical-furniture/iv-stand.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "height": "135-220cm (adjustable)",
+            "hooks": "4 hooks",
+            "material": "Stainless Steel",
+            "base": "5-castor, 50mm wheels with brakes",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-walking-frame",
+          "name": "BROMED Walking Frame (Walker)",
+          "brand": "BROMED",
+          "description": "Lightweight aluminum walking frame for mobility assistance. Folding design for compact storage. Adjustable height with rubber-tipped legs for stability on all surfaces.",
+          "image": "/images/products/medical-furniture/walking-frame.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "height": "79-92cm (adjustable)",
+            "material": "Anodized Aluminum",
+            "capacity": "130 kg",
+            "weight": "2.5 kg",
+            "features": "Folding, rubber tips, non-slip",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "ppe-protective",
+      "name": "PPE & Protective Disposables",
+      "icon": "HardHat",
+      "description": "Personal protective equipment and disposable protection products including face masks, gloves, goggles, face shields, shoe covers, and protective coveralls for healthcare worker safety.",
+      "image": "/images/categories/ppe-protective.jpg",
+      "productCount": 16,
+      "products": [
+        {
+          "id": "bromed-surgical-mask-3ply",
+          "name": "BROMED 3-Ply Surgical Face Mask",
+          "brand": "BROMED",
+          "description": "Three-ply surgical face mask with melt-blown filter layer. Adjustable nose bridge and elastic ear loops. Fluid-resistant outer layer for splash protection.",
+          "image": "/images/products/ppe-protective/surgical-mask-3ply.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "layers": "3-ply (SMS)",
+            "filtration": ">98% BFE",
+            "noseWire": "Adjustable aluminum",
+            "earLoops": "Flat elastic",
+            "color": "Blue / Green / White",
+            "packaging": "Box of 50",
+            "certification": "EN 14683 Type IIR, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-latex-gloves",
+          "name": "BROMED Latex Examination Gloves",
+          "brand": "BROMED",
+          "description": "Powder-free latex examination gloves with textured fingertips for enhanced grip. Ambidextrous fit with beaded cuff for easy donning. High tactile sensitivity for clinical procedures.",
+          "image": "/images/products/ppe-protective/latex-gloves.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "XS / S / M / L / XL",
+            "material": "Natural Rubber Latex",
+            "type": "Powder-free, textured",
+            "thickness": "0.1mm ± 0.01",
+            "AQL": "1.5",
+            "packaging": "Box of 100",
+            "certification": "EN 455, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-nitrile-gloves",
+          "name": "BROMED Nitrile Examination Gloves",
+          "brand": "BROMED",
+          "description": "Powder-free nitrile examination gloves — latex-free alternative for healthcare workers with latex sensitivities. Chemical-resistant with excellent puncture resistance.",
+          "image": "/images/products/ppe-protective/nitrile-gloves.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "XS / S / M / L / XL",
+            "material": "Nitrile (latex-free)",
+            "type": "Powder-free, textured fingertips",
+            "thickness": "0.1mm ± 0.01",
+            "AQL": "1.5",
+            "color": "Blue / Purple",
+            "packaging": "Box of 100",
+            "certification": "EN 455, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-face-shield",
+          "name": "BROMED Full Face Shield",
+          "brand": "BROMED",
+          "description": "Full-face protective shield with anti-fog coating and adjustable headband. Provides splash and droplet protection for eyes, nose, and mouth. Can be worn over prescription glasses.",
+          "image": "/images/products/ppe-protective/face-shield.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "material": "PET (optically clear)",
+            "coating": "Anti-fog",
+            "headband": "Adjustable elastic",
+            "coverage": "Full face (forehead to chin)",
+            "reusable": "Yes (cleanable)",
+            "packaging": "Individual pack",
+            "certification": "EN 166, CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "incontinence-general",
+      "name": "Incontinence & General Products",
+      "icon": "Layers",
+      "description": "Incontinence management products including adult diapers, underpads, wet wipes, and general healthcare consumables for hospitals, nursing homes, and home care settings.",
+      "image": "/images/categories/incontinence-general.jpg",
+      "productCount": 10,
+      "products": [
+        {
+          "id": "bromed-adult-diaper",
+          "name": "BROMED Adult Diaper (Medium)",
+          "brand": "BROMED",
+          "description": "Ultra-absorbent adult diaper with wetness indicator strip. Breathable back sheet prevents skin irritation. Resealable tape tabs for adjustment and refastening.",
+          "image": "/images/products/incontinence-general/adult-diaper.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "M (75-110cm) / L (110-150cm) / XL (150-175cm)",
+            "absorbency": "1500ml+",
+            "features": "Wetness indicator, resealable tabs",
+            "material": "Super absorbent polymer core",
+            "packaging": "Bag of 10/20",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-underpad-disposable",
+          "name": "BROMED Disposable Underpad",
+          "brand": "BROMED",
+          "description": "Disposable absorbent underpad for bed protection. Multi-layer construction with waterproof backing. Soft non-woven top sheet for patient comfort.",
+          "image": "/images/products/incontinence-general/underpad-disposable.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "60 x 90cm",
+            "absorbency": "1200ml",
+            "layers": "5-layer construction",
+            "backing": "Waterproof PE film",
+            "packaging": "Bag of 10/25",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-wet-wipes",
+          "name": "BROMED Cleansing Wet Wipes",
+          "brand": "BROMED",
+          "description": "Pre-moistened cleansing wipes for patient hygiene and skin care. Alcohol-free, dermatologically tested formula. Suitable for full-body cleansing of bedridden patients.",
+          "image": "/images/products/incontinence-general/wet-wipes.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "20 x 30cm",
+            "material": "Non-woven, extra thick",
+            "formula": "Alcohol-free, aloe vera",
+            "packaging": "Pack of 80 with flip-top lid",
+            "certification": "Dermatologically tested, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-pull-up-pants",
+          "name": "BROMED Adult Pull-Up Pants",
+          "brand": "BROMED",
+          "description": "Underwear-style pull-up incontinence pants for active and ambulatory users. Tear-away side seams for easy removal. Discreet fit under regular clothing.",
+          "image": "/images/products/incontinence-general/pull-up-pants.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "sizes": "M / L / XL",
+            "absorbency": "1200ml",
+            "features": "Tear-away seams, cloth-like outer",
+            "material": "Super absorbent core, breathable",
+            "packaging": "Bag of 14",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "medical-beds-cushions",
+      "name": "Medical Beds, Cushions & Mattress",
+      "icon": "BedDouble",
+      "description": "Hospital beds, pressure relief mattresses, positioning cushions, and medical pillows for patient comfort, pressure ulcer prevention, and post-operative care.",
+      "image": "/images/categories/medical-beds-cushions.jpg",
+      "productCount": 8,
+      "products": [
+        {
+          "id": "bromed-hospital-bed-2crank",
+          "name": "BROMED 2-Crank Manual Hospital Bed",
+          "brand": "BROMED",
+          "description": "Two-function manual hospital bed with height adjustment and backrest elevation. Epoxy-coated steel frame with ABS head and foot boards. Includes side rails and IV pole sockets.",
+          "image": "/images/products/medical-beds-cushions/hospital-bed-2crank.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "functions": "2 (height + backrest)",
+            "mattressSize": "200 x 90cm",
+            "frame": "Epoxy-coated steel",
+            "headFootBoard": "ABS plastic, removable",
+            "sideRails": "Collapsible aluminum",
+            "capacity": "200 kg",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-air-mattress-alternating",
+          "name": "BROMED Alternating Pressure Air Mattress",
+          "brand": "BROMED",
+          "description": "Alternating pressure air mattress system for pressure ulcer prevention and treatment. Electric pump with adjustable pressure settings. Alternating cycle provides continuous pressure redistribution.",
+          "image": "/images/products/medical-beds-cushions/air-mattress-alternating.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "200 x 90 x 12.5cm",
+            "cells": "18 cells (alternating)",
+            "pump": "Electric, adjustable pressure",
+            "cycle": "6/12 minute alternating",
+            "material": "Nylon/PVC",
+            "capacity": "150 kg",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-medical-pillow",
+          "name": "BROMED Medical Pillow (Waterproof)",
+          "brand": "BROMED",
+          "description": "Waterproof medical pillow with wipeable PU cover for hospital use. Hypoallergenic hollow fiber filling. Suitable for infection control environments.",
+          "image": "/images/products/medical-beds-cushions/medical-pillow.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "50 x 70cm",
+            "cover": "Waterproof PU (wipeable)",
+            "filling": "Hollow fiber, hypoallergenic",
+            "features": "Infection control compatible",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-bed-mattress-foam",
+          "name": "BROMED Hospital Foam Mattress",
+          "brand": "BROMED",
+          "description": "Standard hospital foam mattress with waterproof PU cover. Multi-density foam layers for patient comfort and basic pressure redistribution. Easy-clean zippered cover.",
+          "image": "/images/products/medical-beds-cushions/bed-mattress-foam.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "size": "190 x 90 x 10cm",
+            "foam": "Multi-density polyurethane",
+            "cover": "Waterproof PU, zippered",
+            "density": "35 kg/m³",
+            "features": "Easy-clean, anti-microbial cover option",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "plastic-products",
+      "name": "Plastic Products",
+      "icon": "Box",
+      "description": "Medical-grade plastic products including medicine cups, basins, bedpans, urinals, and disposable containers for clinical and patient care use.",
+      "image": "/images/categories/plastic-products.jpg",
+      "productCount": 8,
+      "products": [
+        {
+          "id": "bromed-medicine-cup",
+          "name": "BROMED Disposable Medicine Cup",
+          "brand": "BROMED",
+          "description": "Graduated disposable medicine cup for oral medication dispensing. Clear plastic with bold measurement markings. Suitable for liquid and tablet medications.",
+          "image": "/images/products/plastic-products/medicine-cup.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "30ml",
+            "material": "Polypropylene",
+            "markings": "5ml, 10ml, 15ml, 20ml, 30ml",
+            "packaging": "Bag of 100/1000",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-bedpan",
+          "name": "BROMED Bedpan (Plastic)",
+          "brand": "BROMED",
+          "description": "Autoclavable plastic bedpan for bedridden patient use. Ergonomic design with smooth edges for patient comfort. Easy to clean with non-porous surface.",
+          "image": "/images/products/plastic-products/bedpan.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "material": "Polypropylene",
+            "type": "Adult, standard",
+            "features": "Autoclavable, smooth edges",
+            "color": "White / Blue",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-wash-basin",
+          "name": "BROMED Wash Basin (Round)",
+          "brand": "BROMED",
+          "description": "Round plastic wash basin for patient bathing and procedural use. Lightweight with pour spout. Autoclavable for repeated sterilization.",
+          "image": "/images/products/plastic-products/wash-basin.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "capacity": "5 liters",
+            "material": "Polypropylene",
+            "features": "Pour spout, autoclavable",
+            "color": "White / Blue",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "sterile-medical-kits",
+      "name": "Sterile Medical Kits",
+      "icon": "Package",
+      "description": "Pre-packed sterile procedure kits including dressing kits, catheterization kits, suture removal kits, and wound care kits designed for single-use convenience and infection control.",
+      "image": "/images/categories/sterile-medical-kits.jpg",
+      "productCount": 10,
+      "products": [
+        {
+          "id": "bromed-dressing-kit",
+          "name": "BROMED Sterile Dressing Kit",
+          "brand": "BROMED",
+          "description": "Single-use sterile dressing kit containing gauze swabs, cotton balls, forceps, drape, and waste bag. Everything needed for a standard wound dressing change in one convenient sterile package.",
+          "image": "/images/products/sterile-medical-kits/dressing-kit.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "contents": "Gauze swabs (5), cotton balls (5), forceps (1), drape (1), waste bag (1)",
+            "sterilization": "EO Sterilized",
+            "material": "Non-woven tray",
+            "packaging": "Individual sterile peel-pack",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-suture-removal-kit",
+          "name": "BROMED Suture Removal Kit",
+          "brand": "BROMED",
+          "description": "Disposable suture removal kit containing stitch cutter, forceps, gauze swabs, and adhesive strips. Sterile single-use design for safe and hygienic suture removal.",
+          "image": "/images/products/sterile-medical-kits/suture-removal-kit.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "contents": "Stitch cutter (1), forceps (1), gauze swabs (3), adhesive strips (3)",
+            "sterilization": "EO Sterilized",
+            "packaging": "Individual sterile peel-pack",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-catheterization-kit",
+          "name": "BROMED Urinary Catheterization Kit",
+          "brand": "BROMED",
+          "description": "Complete sterile kit for urinary catheterization procedure. Contains drape, swabs, lubricant, specimen container, forceps, and collection bag — all components for clean catheter insertion.",
+          "image": "/images/products/sterile-medical-kits/catheterization-kit.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "contents": "Fenestrated drape, swabs, lubricant sachet, specimen container, forceps, collection bag",
+            "note": "Catheter not included (ordered separately by size)",
+            "sterilization": "EO Sterilized",
+            "packaging": "Sterile procedure tray",
+            "certification": "ISO 13485, CE Marked"
+          },
+          "featured": true
+        },
+        {
+          "id": "bromed-irrigation-tray",
+          "name": "BROMED Irrigation Tray Kit",
+          "brand": "BROMED",
+          "description": "Sterile irrigation tray for wound irrigation and bladder irrigation procedures. Contains basin, syringe, tubing, drape, and gauze in a single sterile pack.",
+          "image": "/images/products/sterile-medical-kits/irrigation-tray.jpg",
+          "price": null,
+          "priceLabel": "Request Quote",
+          "specifications": {
+            "contents": "Basin, 60ml syringe, tubing, drape, gauze swabs",
+            "sterilization": "EO Sterilized",
+            "packaging": "Sterile procedure tray",
+            "certification": "CE Marked"
+          },
+          "featured": true
+        }
+      ]
+    }
+  ]
+}
