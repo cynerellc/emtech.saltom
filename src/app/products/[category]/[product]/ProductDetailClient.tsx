@@ -146,7 +146,7 @@ export function ProductDetailClient({
   return (
     <main>
       {/* ── Hero: Breadcrumb + Image | Info + CTA ── */}
-      <section className="section-mesh-light py-10 md:py-16">
+      <section className="section-mesh-light pt-36 pb-10 md:pt-40 md:pb-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimateIn variant="fadeUp" delay={0}>
             <Breadcrumb

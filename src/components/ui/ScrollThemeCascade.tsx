@@ -46,7 +46,7 @@ export function ScrollThemeCascade({ children }: ScrollThemeCascadeProps) {
 
       const trigger = ScrollTrigger.create({
         trigger: wrapper,
-        start: "top 20%",
+        start: "top 40%",
         onEnter: () => {
           activatedRef.current.add(i);
           revealSection(i);
@@ -121,8 +121,9 @@ export function ScrollThemeCascade({ children }: ScrollThemeCascadeProps) {
       }
       overlay.classList.add(`cascade-bg-${sourceTheme}`);
 
-      // Update cascade text theme data attribute
+      // Update cascade text theme data attributes
       wrapper.setAttribute("data-cascade-text-theme", sourceFamily);
+      wrapper.setAttribute("data-cascade-source-theme", sourceTheme);
     }
   }
 
@@ -139,8 +140,10 @@ export function ScrollThemeCascade({ children }: ScrollThemeCascadeProps) {
               wrapperRefs.current[index] = el;
             }}
             className="cascade-section-wrapper"
+            data-section-id={config.id}
             data-cascade-active={index === 0 ? "true" : "false"}
             data-cascade-text-theme="dark"
+            data-cascade-source-theme="dark-base"
             data-section-own-theme={config.themeFamily}
           >
             {index > 0 && (

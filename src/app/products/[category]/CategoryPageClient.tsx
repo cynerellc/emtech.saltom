@@ -4,8 +4,6 @@ import Link from "next/link";
 import {
   Package as PackageIcon,
   Building2,
-  ShieldCheck,
-  Truck,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { AnimateIn } from "@/components/ui/AnimateIn";
@@ -26,8 +24,6 @@ interface CategoryPageClientProps {
 const quickStats = [
   { icon: PackageIcon, getValue: (cat: Category) => `${cat.productCount}`, label: "Products in Category" },
   { icon: Building2, value: "150+", label: "Active Clients" },
-  { icon: ShieldCheck, value: "ISO", label: "Certified Quality" },
-  { icon: Truck, value: "24h", label: "Delivery Available" },
 ];
 
 export function CategoryPageClient({
@@ -73,7 +69,7 @@ export function CategoryPageClient({
                 </div>
               )}
               <h1 className="text-3xl md:text-[48px] font-extrabold text-white leading-tight">
-                <span className="gradient-text-primary">{category.name}</span>
+                {category.name}
               </h1>
             </div>
           </AnimateIn>

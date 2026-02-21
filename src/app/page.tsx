@@ -27,23 +27,43 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
-      <HeroSection />
+      <div className="section-hero">
+        <HeroSection />
+      </div>
       <ScrollThemeCascade>
-        <TrustIndicators />
-        <AboutPreview />
-        <ProductCategories />
-        <FeaturedProducts />
-        <BrandPartners />
-        <WhyChooseUs />
-        <ClienteleReach />
+        <div className="section-trust-indicators">
+          <TrustIndicators />
+        </div>
+        <div className="section-about-preview">
+          <AboutPreview />
+        </div>
+        <div className="section-product-categories">
+          <ProductCategories />
+        </div>
+        <div className="section-featured-products">
+          <FeaturedProducts />
+        </div>
+        <div className="section-brand-partners">
+          <BrandPartners />
+        </div>
+        <div className="section-why-choose-us">
+          <WhyChooseUs />
+        </div>
+        <div className="section-clientele-reach">
+          <ClienteleReach />
+        </div>
       </ScrollThemeCascade>
-      <CtaBanner />
-      <PageFaq
-        items={HOME_FAQ}
-        title="Questions About Our Services"
-        highlightWord="Services"
-        subtitle="Find answers to common questions about our medical equipment and distribution services"
-      />
+      <div className="section-cta-banner">
+        <CtaBanner />
+      </div>
+      <div className="section-faq">
+        <PageFaq
+          items={HOME_FAQ}
+          title="Questions About Our Services"
+          highlightWord="Services"
+          subtitle="Find answers to common questions about our medical equipment and distribution services"
+        />
+      </div>
     </>
   );
 }

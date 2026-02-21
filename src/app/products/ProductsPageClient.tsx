@@ -1,21 +1,12 @@
 "use client";
 
-import { Package, Layers, Building2, Truck } from "lucide-react";
 import { AnimateIn } from "@/components/ui/AnimateIn";
-import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { ParallaxBackground } from "@/components/ui/ParallaxBackground";
 import { CategoryNav } from "@/components/sections/products/CategoryNav";
 import { CategorySection } from "@/components/sections/products/CategorySection";
 import { CatalogueCta } from "@/components/sections/products/CatalogueCta";
 import type { Category } from "@/types/product";
-
-const PRODUCT_STATS = [
-  { icon: Package, num: 2500, suffix: "+", label: "Products" },
-  { icon: Layers, num: 25, suffix: "", label: "Categories" },
-  { icon: Building2, num: 150, suffix: "+", label: "Active Clients" },
-  { icon: Truck, num: 24, suffix: "h", label: "Delivery" },
-];
 
 interface ProductsPageClientProps {
   categories: Category[];
@@ -79,38 +70,6 @@ export function ProductsPageClient({ categories }: ProductsPageClientProps) {
           </AnimateIn>
         </div>
       </section>
-
-      <div className="relative z-10 w-full glass-panel-dark border-t border-[rgba(255,255,255,0.08)]" style={{ marginTop: "-1px" }}>
-        <div
-          className="absolute bottom-0 left-0 right-0 h-[2px]"
-          style={{ background: "linear-gradient(135deg, #C52725, #CC4918)" }}
-        />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-4">
-            {PRODUCT_STATS.map((stat, i) => {
-              const Icon = stat.icon;
-              return (
-                <AnimateIn key={stat.label} variant="scaleUp" delay={0.1 + i * 0.1}>
-                  <div className="flex flex-col items-center text-center gap-2">
-                    <div className="w-10 h-10 rounded-full flex items-center justify-center mb-1" style={{ background: "rgba(197,39,37,0.15)", border: "1px solid rgba(197,39,37,0.25)" }}>
-                      <Icon className="w-5 h-5 text-[#e05553]" />
-                    </div>
-                    <AnimatedCounter
-                      end={stat.num}
-                      suffix={stat.suffix}
-                      duration={2}
-                      className="text-[32px] md:text-[44px] font-extrabold text-white leading-none tracking-[-0.02em]"
-                    />
-                    <span className="text-[12px] md:text-[13px] text-[rgba(255,255,255,0.5)] uppercase tracking-[0.05em]">
-                      {stat.label}
-                    </span>
-                  </div>
-                </AnimateIn>
-              );
-            })}
-          </div>
-        </div>
-      </div>
 
       <CategoryNav categories={categories} />
 

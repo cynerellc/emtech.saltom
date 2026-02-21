@@ -28,7 +28,8 @@ function getOpenStatus(): { isOpen: boolean; dayIndex: number } {
   return { isOpen: isWorkDay && isWorkHour, dayIndex };
 }
 
-export function WorkingHours() {
+export function WorkingHours({ variant = "light" }: { variant?: "light" | "dark" }) {
+  const isDark = variant === "dark";
   const [status, setStatus] = useState<{ isOpen: boolean; dayIndex: number }>(() => getOpenStatus());
 
   useEffect(() => {
@@ -44,10 +45,10 @@ export function WorkingHours() {
     <div>
       <AnimateIn variant="fadeUp">
         <div className="flex items-center gap-3 mb-6">
-          <div className="w-10 h-10 rounded-xl bg-primary/[0.06] flex items-center justify-center">
-            <Clock size={22} className="text-primary" />
+          <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${isDark ? "bg-primary/10" : "bg-primary/[0.06]"}`}>
+            <Clock size={22} className={isDark ? "text-primary-light" : "text-primary"} />
           </div>
-          <h2 className="text-[28px] font-bold text-text-primary">
+          <h2 className={`text-[22px] font-semibold ${isDark ? "text-white" : "text-text-primary"}`}>
             Working{" "}
             <span className="gradient-text-primary">Hours</span>
           </h2>
@@ -55,8 +56,12 @@ export function WorkingHours() {
           <span
             className={`ml-auto inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold ${
               status.isOpen
-                ? "bg-emerald-50 text-emerald-600 border border-emerald-200"
-                : "bg-red-50 text-red-500 border border-red-200"
+                ? isDark
+                  ? "bg-emerald-500/15 text-emerald-400 border border-emerald-500/30"
+                  : "bg-emerald-50 text-emerald-600 border border-emerald-200"
+                : isDark
+                  ? "bg-red-500/15 text-red-400 border border-red-500/30"
+                  : "bg-red-50 text-red-500 border border-red-200"
             }`}
           >
             <span
@@ -72,8 +77,8 @@ export function WorkingHours() {
       </AnimateIn>
 
       <AnimateIn variant="fadeUp" delay={0.1}>
-        <div className="glass-panel rounded-2xl overflow-hidden">
-          <div className="divide-y divide-[rgba(0,0,0,0.06)]">
+        <div className={`rounded-2xl overflow-hidden ${isDark ? "bg-white/[0.04] border border-white/[0.06]" : "glass-panel"}`}>
+          <div className={`divide-y ${isDark ? "divide-white/[0.06]" : "divide-[rgba(0,0,0,0.06)]"}`}>
             {SCHEDULE.map((item) => {
               const isToday = item.dayIndex === currentDay;
               const isClosed = item.hours === "Closed";
@@ -81,8 +86,8 @@ export function WorkingHours() {
               return (
                 <div
                   key={item.day}
-                  className={`flex items-center justify-between px-6 py-4 transition-colors ${
-                    isToday ? "bg-primary/[0.03]" : ""
+                  className={`flex items-center justify-between px-6 py-3.5 transition-colors ${
+                    isToday ? (isDark ? "bg-primary/[0.06]" : "bg-primary/[0.03]") : ""
                   }`}
                 >
                   <div className="flex items-center gap-3">
@@ -94,8 +99,8 @@ export function WorkingHours() {
                     <span
                       className={`text-[15px] ${
                         isToday
-                          ? "font-semibold text-text-primary"
-                          : "text-text-secondary"
+                          ? isDark ? "font-semibold text-white" : "font-semibold text-text-primary"
+                          : isDark ? "text-[rgba(255,255,255,0.6)]" : "text-text-secondary"
                       }`}
                     >
                       {item.day}
@@ -104,10 +109,10 @@ export function WorkingHours() {
                   <span
                     className={`text-[15px] ${
                       isClosed
-                        ? "text-text-muted"
+                        ? isDark ? "text-[rgba(255,255,255,0.3)]" : "text-text-muted"
                         : isToday
-                        ? "font-semibold text-primary"
-                        : "text-text-secondary"
+                        ? "font-semibold text-primary-light"
+                        : isDark ? "text-[rgba(255,255,255,0.6)]" : "text-text-secondary"
                     }`}
                   >
                     {item.hours}
@@ -117,8 +122,8 @@ export function WorkingHours() {
             })}
           </div>
 
-          <div className="px-6 py-3 border-t border-[rgba(0,0,0,0.06)] bg-[rgba(0,0,0,0.01)]">
-            <p className="text-xs text-text-muted text-center">
+          <div className={`px-6 py-3 border-t ${isDark ? "border-white/[0.06] bg-white/[0.02]" : "border-[rgba(0,0,0,0.06)] bg-[rgba(0,0,0,0.01)]"}`}>
+            <p className={`text-xs text-center ${isDark ? "text-[rgba(255,255,255,0.3)]" : "text-text-muted"}`}>
               GST (Gulf Standard Time) &middot; UTC+4
             </p>
           </div>

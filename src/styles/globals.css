@@ -23,13 +23,17 @@
   --color-glass-border: rgba(255, 255, 255, 0.18);
   --color-glass-border-dark: rgba(255, 255, 255, 0.08);
 
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Raleway", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Poppins", ui-sans-serif, system-ui, sans-serif;
 
   --animate-marquee: marquee 40s linear infinite;
   --animate-marquee-reverse: marquee-reverse 40s linear infinite;
   --animate-shimmer: shimmer 1.5s infinite;
   --animate-pulse-soft: pulse-soft 2s ease-in-out infinite;
   --animate-float: float 6s ease-in-out infinite;
+  --animate-icon-glow-pulse: iconGlowPulse 3s ease-in-out infinite;
+  --animate-border-gradient-rotate: borderGradientRotate 4s linear infinite;
+  --animate-image-breathe: imageBreathe 8s ease-in-out infinite;
 }
 
 @keyframes marquee {
@@ -96,6 +100,33 @@
   100% { transform: translateX(200%) rotate(12deg); }
 }
 
+@property --border-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes glassShinePeriodic {
+  0% { transform: translateX(-100%) rotate(12deg); }
+  8% { transform: translateX(200%) rotate(12deg); }
+  100% { transform: translateX(200%) rotate(12deg); }
+}
+
+@keyframes iconGlowPulse {
+  0%, 100% { background-color: rgba(197, 39, 37, 0.15); }
+  50% { background-color: rgba(197, 39, 37, 0.35); }
+}
+
+@keyframes borderGradientRotate {
+  0% { --border-angle: 0deg; }
+  100% { --border-angle: 360deg; }
+}
+
+@keyframes imageBreathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
 /* Base styles */
 html {
   scroll-behavior: smooth;
@@ -109,13 +140,18 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Trust indicators section */
+.section-trust-indicators,
+.cascade-section-wrapper[data-section-id="trust-indicators"] {
+  background-color: #0D0E14;
+}
+
 /* ─── Apple Liquid Glass Design System ─── */
 
 /* Glass Panel — floating cards, content blocks (light bg) */
 .glass-panel {
   background: rgba(255, 255, 255, 0.55);
   backdrop-filter: blur(24px) saturate(1.4);
-  -webkit-backdrop-filter: blur(24px) saturate(1.4);
   border: 1px solid rgba(255, 255, 255, 0.45);
   box-shadow:
     0 8px 32px rgba(0, 0, 0, 0.04),
@@ -135,7 +171,6 @@ body {
 .glass-elevated {
   background: rgba(255, 255, 255, 0.65);
   backdrop-filter: blur(32px) saturate(1.6);
-  -webkit-backdrop-filter: blur(32px) saturate(1.6);
   border: 1px solid rgba(255, 255, 255, 0.55);
   box-shadow:
     0 16px 48px rgba(0, 0, 0, 0.06),
@@ -147,7 +182,6 @@ body {
 .glass-panel-dark {
   background: rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(24px) saturate(1.2);
-  -webkit-backdrop-filter: blur(24px) saturate(1.2);
   border: 1px solid rgba(255, 255, 255, 0.1);
   box-shadow:
     0 8px 32px rgba(0, 0, 0, 0.2),
@@ -163,7 +197,6 @@ body {
 .glass-elevated-dark {
   background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(32px) saturate(1.3);
-  -webkit-backdrop-filter: blur(32px) saturate(1.3);
   border: 1px solid rgba(255, 255, 255, 0.12);
   box-shadow:
     0 16px 48px rgba(0, 0, 0, 0.3),
@@ -174,7 +207,6 @@ body {
 .glass-light {
   background: rgba(255, 255, 255, 0.5);
   backdrop-filter: blur(16px) saturate(1.3);
-  -webkit-backdrop-filter: blur(16px) saturate(1.3);
   border: 1px solid rgba(255, 255, 255, 0.35);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
@@ -182,7 +214,6 @@ body {
 .glass-dark {
   background: rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(16px) saturate(1.2);
-  -webkit-backdrop-filter: blur(16px) saturate(1.2);
   border: 1px solid rgba(255, 255, 255, 0.08);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
@@ -190,7 +221,6 @@ body {
 .glass-button {
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(12px) saturate(1.3);
-  -webkit-backdrop-filter: blur(12px) saturate(1.3);
   border: 1px solid rgba(255, 255, 255, 0.22);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
 }
@@ -198,22 +228,20 @@ body {
 .glass-pill {
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .glass-input {
   background: rgba(255, 255, 255, 0.6);
   backdrop-filter: blur(12px) saturate(1.3);
-  -webkit-backdrop-filter: blur(12px) saturate(1.3);
   border: 1px solid rgba(0, 0, 0, 0.08);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 
 .glass-nav {
-  background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(24px) saturate(1.8);
-  -webkit-backdrop-filter: blur(24px) saturate(1.8);
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(32px) saturate(1.8);
+
   border-bottom: 1px solid rgba(255, 255, 255, 0.25);
   box-shadow:
     0 1px 24px rgba(0, 0, 0, 0.06),
@@ -281,6 +309,10 @@ body {
 
 .glass-shine:hover::after {
   animation: glassShine 0.6s ease-out forwards;
+}
+
+.glass-shine-periodic::after {
+  animation: glassShinePeriodic 8s ease-out infinite;
 }
 
 /* Section mesh backgrounds — eliminates hard section boundaries */
@@ -372,7 +404,8 @@ body {
 }
 
 /* Text balance for headings */
-h1, h2, h3 {
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
   text-wrap: balance;
 }
 
@@ -482,6 +515,31 @@ h1, h2, h3 {
   background: rgba(255, 255, 255, 0.08) !important;
   border-color: rgba(255, 255, 255, 0.12) !important;
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+}
+
+/* ── "Why Choose Us" section: brand colors → black when inactive ──
+   Orange/red brand text (.text-primary, .gradient-text-primary, .gradient-primary)
+   is unreadable against the cascade overlay (typically the secondary/orange theme
+   from Brand Partners above). Override to black until the section activates at 40%. */
+
+[data-section-id="why-choose-us"] .text-primary {
+  transition: color 0.5s ease;
+}
+
+[data-section-id="why-choose-us"] .gradient-text-primary {
+  transition: -webkit-text-fill-color 0.5s ease;
+}
+
+[data-section-id="why-choose-us"][data-cascade-active="false"] .text-primary {
+  color: #0A0A14 !important;
+}
+
+[data-section-id="why-choose-us"][data-cascade-active="false"] .gradient-text-primary {
+  -webkit-text-fill-color: #0A0A14 !important;
+}
+
+[data-section-id="why-choose-us"][data-cascade-active="false"] .gradient-primary {
+  background: #0A0A14 !important;
 }
 
 /* ── Light cascade over dark sections ──

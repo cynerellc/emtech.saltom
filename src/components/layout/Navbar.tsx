@@ -108,15 +108,27 @@ export function Navbar() {
 
       <header
         className={cn(
-          "fixed left-0 right-0 z-50 transition-all duration-300",
+          "fixed left-0 right-0 z-50 transition-[top,height,background-color,border-color,box-shadow,opacity] duration-300",
           scrolled
             ? "top-0 glass-nav h-16"
             : isHome
-            ? "top-9 h-20 bg-white/[0.03] backdrop-blur-[2px]"
+            ? "top-9 h-20"
             : "top-9 h-20 bg-white/70 backdrop-blur-2xl border-b border-white/40 shadow-[0_1px_12px_rgba(0,0,0,0.04)]"
         )}
       >
-        <div className="max-w-[1440px] mx-auto h-full flex items-center justify-between px-6 lg:px-20">
+        {/* Backdrop blur layer with fade at bottom — only on home initial state */}
+        {isHome && !scrolled && (
+          <div
+            className="absolute inset-0 bg-white/[0.06]"
+            style={{
+              backdropFilter: "blur(20px)",
+              WebkitBackdropFilter: "blur(20px)",
+              maskImage: "linear-gradient(to bottom, black 50%, rgba(0,0,0,0.45) 100%)",
+              WebkitMaskImage: "linear-gradient(to bottom, black 50%, rgba(0,0,0,0.45) 100%)",
+            }}
+          />
+        )}
+        <div className="relative max-w-[1440px] mx-auto h-full flex items-center justify-between px-6 lg:px-20">
           <Link href="/" className="relative shrink-0">
             <Image
               src="/images/logo/saltom_logo.png"

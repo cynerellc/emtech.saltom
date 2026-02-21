@@ -104,51 +104,48 @@ export default function ContactPage() {
       <section className="section-mesh-dark py-20 lg:py-24 relative overflow-hidden">
         <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 lg:px-20">
           <AnimateIn variant="scaleUp">
-            <div className="glass-panel-dark rounded-3xl p-8 md:p-10 max-w-4xl mx-auto">
-              <h3 className="text-[22px] font-semibold text-white mb-8">
-                {COMPANY.name} — Head Office
-              </h3>
+            <div className="glass-panel-dark rounded-3xl p-8 md:p-10 max-w-6xl mx-auto">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12">
+                <div>
+                  <h3 className="text-[22px] font-semibold text-white mb-8">
+                    {COMPANY.name} — Head Office
+                  </h3>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                {officeDetails.map((detail, i) => {
-                  const Icon = detail.icon;
-                  return (
-                    <AnimateIn key={detail.label} variant="fadeUp" delay={0.1 + i * 0.06}>
-                      <div className="flex items-start gap-3">
-                        <div className="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
-                          <Icon size={18} className="text-primary-light" />
-                        </div>
-                        <div>
-                          <p className="text-[13px] text-[rgba(255,255,255,0.4)] mb-0.5">
-                            {detail.label}
-                          </p>
-                          {detail.href ? (
-                            <a
-                              href={detail.href}
-                              className="text-[15px] text-white hover:text-primary transition-colors"
-                            >
-                              {detail.value}
-                            </a>
-                          ) : (
-                            <p className="text-[15px] text-white">{detail.value}</p>
-                          )}
-                        </div>
-                      </div>
-                    </AnimateIn>
-                  );
-                })}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    {officeDetails.map((detail, i) => {
+                      const Icon = detail.icon;
+                      return (
+                        <AnimateIn key={detail.label} variant="fadeUp" delay={0.1 + i * 0.06}>
+                          <div className="flex items-start gap-3">
+                            <div className="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
+                              <Icon size={18} className="text-primary-light" />
+                            </div>
+                            <div>
+                              <p className="text-[13px] text-[rgba(255,255,255,0.4)] mb-0.5">
+                                {detail.label}
+                              </p>
+                              {detail.href ? (
+                                <a
+                                  href={detail.href}
+                                  className="text-[15px] text-white hover:text-primary transition-colors"
+                                >
+                                  {detail.value}
+                                </a>
+                              ) : (
+                                <p className="text-[15px] text-white">{detail.value}</p>
+                              )}
+                            </div>
+                          </div>
+                        </AnimateIn>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <WorkingHours variant="dark" />
               </div>
             </div>
           </AnimateIn>
-        </div>
-      </section>
-
-      <section className="section-mesh-light py-20 lg:py-24">
-        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
-            <WorkingHours />
-            <div />
-          </div>
         </div>
       </section>
 

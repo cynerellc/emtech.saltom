@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "generate-images": "npx tsx scripts/generate-images.ts",
-    "generate-cert-images": "npx tsx scripts/generate-certification-images.ts"
+    "generate-cert-images": "npx tsx scripts/generate-certification-images.ts",
+    "generate-medical-person": "npx tsx scripts/generate-medical-person.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",
