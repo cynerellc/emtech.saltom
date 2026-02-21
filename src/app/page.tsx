@@ -8,6 +8,7 @@ import { BrandPartners } from "@/components/sections/home/BrandPartners";
 import { WhyChooseUs } from "@/components/sections/home/WhyChooseUs";
 import { ClienteleReach } from "@/components/sections/home/ClienteleReach";
 import { CtaBanner } from "@/components/sections/home/CtaBanner";
+import { ScrollThemeCascade } from "@/components/ui/ScrollThemeCascade";
 import { PageFaq } from "@/components/ui/PageFaq";
 import { HOME_FAQ } from "@/lib/constants";
 
@@ -27,13 +28,15 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <TrustIndicators />
-      <AboutPreview />
-      <ProductCategories />
-      <FeaturedProducts />
-      <BrandPartners />
-      <WhyChooseUs />
-      <ClienteleReach />
+      <ScrollThemeCascade>
+        <TrustIndicators />
+        <AboutPreview />
+        <ProductCategories />
+        <FeaturedProducts />
+        <BrandPartners />
+        <WhyChooseUs />
+        <ClienteleReach />
+      </ScrollThemeCascade>
       <CtaBanner />
       <PageFaq
         items={HOME_FAQ}

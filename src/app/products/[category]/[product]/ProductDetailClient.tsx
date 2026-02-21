@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   MessageSquare,
@@ -8,16 +9,19 @@ import {
   Phone,
   ArrowRight,
   ShieldCheck,
+  Package,
+  CheckCircle,
+  Truck,
+  Clock,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
 import { AnimateIn } from "@/components/ui/AnimateIn";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { GlassPill } from "@/components/ui/GlassPill";
 import { GlassButton } from "@/components/ui/GlassButton";
-import { ProductImageGallery } from "@/components/products/ProductImageGallery";
 import { ProductSpecsTable } from "@/components/products/ProductSpecsTable";
 import { ProductCard } from "@/components/products/ProductCard";
 import { ProductGrid } from "@/components/products/ProductGrid";
+import { CatalogueCta } from "@/components/sections/products/CatalogueCta";
 import { COMPANY } from "@/lib/constants";
 import type { Product, Category } from "@/types/product";
 
@@ -27,55 +31,123 @@ interface ProductDetailClientProps {
   relatedProducts: Product[];
 }
 
-type TabKey = "description" | "specifications" | "certifications";
+/* ──────────────────────────────────────────────
+   Certification registry — data-driven from
+   product.specifications.certification field
+   ────────────────────────────────────────────── */
 
-const TABS: { key: TabKey; label: string }[] = [
-  { key: "description", label: "Description" },
-  { key: "specifications", label: "Specifications" },
-  { key: "certifications", label: "Certifications" },
-];
+interface CertInfo {
+  name: string;
+  description: string;
+}
 
-const CERTIFICATIONS = [
-  {
+const CERT_REGISTRY: Record<string, CertInfo> = {
+  "iso 13485": {
+    name: "ISO 13485",
+    description:
+      "Medical Devices Quality Management System — specific to medical device manufacturing.",
+  },
+  "iso 9001": {
     name: "ISO 9001:2015",
-    description: "Quality Management System certification ensuring consistent quality processes.",
-    icon: ShieldCheck,
+    description:
+      "Quality Management System certification ensuring consistent quality processes.",
   },
-  {
-    name: "ISO 13485:2016",
-    description: "Medical Devices Quality Management System — specific to medical device manufacturing.",
-    icon: ShieldCheck,
-  },
-  {
+  "ce marked": {
     name: "CE Marking",
-    description: "European conformity mark indicating compliance with EU health, safety, and environmental requirements.",
-    icon: ShieldCheck,
+    description:
+      "European conformity mark indicating compliance with EU health, safety, and environmental requirements.",
   },
-  {
-    name: "UAE MOH Registered",
-    description: "Registered with UAE Ministry of Health for distribution within the United Arab Emirates.",
-    icon: ShieldCheck,
+  "ce marking": {
+    name: "CE Marking",
+    description:
+      "European conformity mark indicating compliance with EU health, safety, and environmental requirements.",
   },
-];
+  "fda": {
+    name: "FDA Cleared",
+    description:
+      "Cleared by the U.S. Food and Drug Administration for commercial distribution.",
+  },
+};
+
+const UAE_MOH_CERT: CertInfo = {
+  name: "UAE MOH Registered",
+  description:
+    "Registered with UAE Ministry of Health for distribution within the United Arab Emirates.",
+};
+
+function parseCertifications(certField: string | undefined): CertInfo[] {
+  const certs: CertInfo[] = [];
+  const seen = new Set<string>();
+
+  if (certField) {
+    const parts = certField.split(",").map((s) => s.trim().toLowerCase());
+    for (const part of parts) {
+      for (const [key, info] of Object.entries(CERT_REGISTRY)) {
+        if (part.includes(key) && !seen.has(info.name)) {
+          certs.push(info);
+          seen.add(info.name);
+        }
+      }
+    }
+  }
+
+  // Always include UAE MOH as a company-wide certification
+  if (!seen.has(UAE_MOH_CERT.name)) {
+    certs.push(UAE_MOH_CERT);
+  }
+
+  return certs;
+}
+
+/* ──────────────────────────────────────────────
+   Trust micro-signals shown below CTA buttons
+   ────────────────────────────────────────────── */
+
+const TRUST_SIGNALS = [
+  { icon: CheckCircle, label: "Certified Products" },
+  { icon: Truck, label: "UAE Delivery" },
+  { icon: Clock, label: "24hr Response" },
+] as const;
+
+/* ──────────────────────────────────────────────
+   Component
+   ────────────────────────────────────────────── */
 
 export function ProductDetailClient({
   product,
   category,
   relatedProducts,
 }: ProductDetailClientProps) {
-  const [activeTab, setActiveTab] = useState<TabKey>("description");
+  const [imgError, setImgError] = useState(false);
+  const [showStickyCta, setShowStickyCta] = useState(false);
+  const ctaRef = useRef<HTMLDivElement>(null);
 
-  const images = [product.image];
+  // IntersectionObserver — show mobile sticky CTA when hero CTA leaves viewport
+  useEffect(() => {
+    const el = ctaRef.current;
+    if (!el) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setShowStickyCta(!entry.isIntersecting),
+      { threshold: 0 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   const specEntries = Object.entries(product.specifications).filter(
     ([, v]) => v !== undefined
   );
-  const quickSpecs = specEntries.slice(0, 5);
+
+  const certifications = parseCertifications(
+    product.specifications.certification
+  );
 
   return (
     <main>
-      <section className="section-mesh-light border-b border-[rgba(0,0,0,0.04)]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2">
+      {/* ── Hero: Breadcrumb + Image | Info + CTA ── */}
+      <section className="section-mesh-light py-10 md:py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimateIn variant="fadeUp" delay={0}>
             <Breadcrumb
               items={[
@@ -87,109 +159,120 @@ export function ProductDetailClient({
               light={false}
             />
           </AnimateIn>
-        </div>
-      </section>
 
-      <section className="section-mesh-light py-10 md:py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
-            <AnimateIn variant="fadeLeft" delay={0.1}>
-              <ProductImageGallery
-                images={images}
-                productName={product.name}
-              />
+            {/* Product image — simple with error fallback */}
+            <AnimateIn variant="fadeLeft" delay={0.05}>
+              <div className="glass-panel glass-shine rounded-3xl aspect-square flex items-center justify-center overflow-hidden p-2">
+                {imgError ? (
+                  <div className="flex flex-col items-center gap-3 text-text-muted">
+                    <Package size={48} strokeWidth={1.5} />
+                    <span className="text-sm">Image unavailable</span>
+                  </div>
+                ) : (
+                  <Image
+                    src={product.image}
+                    alt={product.name}
+                    width={600}
+                    height={600}
+                    className="object-contain w-full h-full"
+                    priority
+                    onError={() => setImgError(true)}
+                  />
+                )}
+              </div>
             </AnimateIn>
 
+            {/* Product info + CTA */}
             <div>
-              <AnimateIn variant="fadeRight" delay={0.15}>
+              <AnimateIn variant="fadeRight" delay={0.08}>
                 <GlassPill variant="default" size="sm" className="mb-3">
                   {category.name}
                 </GlassPill>
               </AnimateIn>
 
-              <AnimateIn variant="fadeRight" delay={0.2}>
+              <AnimateIn variant="fadeRight" delay={0.1}>
                 <h1 className="text-[28px] md:text-[36px] font-extrabold leading-[1.15] mb-2 gradient-text-primary">
                   {product.name}
                 </h1>
               </AnimateIn>
 
-              <AnimateIn variant="fadeRight" delay={0.25}>
+              <AnimateIn variant="fadeRight" delay={0.12}>
                 <p className="text-[15px] font-medium text-text-secondary mb-4">
                   By {product.brand}
                 </p>
               </AnimateIn>
 
-              <AnimateIn variant="fadeRight" delay={0.3}>
+              <AnimateIn variant="fadeRight" delay={0.14}>
                 <p className="text-base text-text-secondary leading-relaxed mb-6">
                   {product.description}
                 </p>
               </AnimateIn>
 
-              {quickSpecs.length > 0 && (
-                <AnimateIn variant="fadeRight" delay={0.35}>
-                  <div className="glass-elevated glass-specular rounded-2xl p-5 mb-6">
-                    {quickSpecs.map(([key, value], i) => (
+              {/* CTA glass card with price, buttons, trust signals */}
+              <AnimateIn variant="fadeRight" delay={0.18}>
+                <div
+                  ref={ctaRef}
+                  className="glass-elevated glass-specular rounded-2xl p-6"
+                >
+                  {/* Price */}
+                  <div className="mb-5">
+                    {product.price ? (
+                      <span className="text-[28px] font-extrabold gradient-text-primary">
+                        AED {product.price.toFixed(2)}
+                      </span>
+                    ) : (
+                      <span className="text-xl font-semibold gradient-text-primary">
+                        {product.priceLabel}
+                      </span>
+                    )}
+                  </div>
+
+                  {/* Action buttons */}
+                  <div className="flex flex-col gap-3 mb-5">
+                    <GlassButton
+                      variant="primary"
+                      size="lg"
+                      icon={<MessageSquare size={18} />}
+                      href="/contact"
+                      className="w-full justify-center h-[52px]"
+                    >
+                      Request Quote
+                    </GlassButton>
+                    <GlassButton
+                      variant="secondary"
+                      size="md"
+                      icon={<FileDown size={18} />}
+                      href={COMPANY.catalogueUrl}
+                      className="w-full justify-center"
+                    >
+                      Download Catalogue
+                    </GlassButton>
+                    <GlassButton
+                      variant="ghost"
+                      size="md"
+                      icon={<Phone size={18} />}
+                      href={`tel:${COMPANY.phone}`}
+                      className="w-full justify-center"
+                    >
+                      Contact Sales Team
+                    </GlassButton>
+                  </div>
+
+                  {/* Trust micro-signals */}
+                  <div className="flex items-center justify-between gap-2 pt-4 border-t border-[rgba(0,0,0,0.06)]">
+                    {TRUST_SIGNALS.map(({ icon: Icon, label }) => (
                       <div
-                        key={key}
-                        className={cn(
-                          "flex items-center justify-between py-2.5",
-                          i < quickSpecs.length - 1 &&
-                            "border-b border-[rgba(0,0,0,0.06)]"
-                        )}
+                        key={label}
+                        className="flex items-center gap-1.5 text-text-muted"
                       >
-                        <span className="text-sm text-text-muted capitalize">
-                          {key.replace(/([A-Z])/g, " $1").trim()}
-                        </span>
-                        <span className="text-sm font-semibold text-text-primary">
-                          {value}
+                        <Icon size={14} className="text-primary shrink-0" />
+                        <span className="text-[11px] sm:text-xs font-medium">
+                          {label}
                         </span>
                       </div>
                     ))}
                   </div>
-                </AnimateIn>
-              )}
-
-              <AnimateIn variant="fadeRight" delay={0.4}>
-                <div className="mb-6">
-                  {product.price ? (
-                    <span className="text-[28px] font-extrabold gradient-text-primary">
-                      AED {product.price.toFixed(2)}
-                    </span>
-                  ) : (
-                    <span className="text-xl font-semibold gradient-text-primary">
-                      {product.priceLabel}
-                    </span>
-                  )}
-                </div>
-              </AnimateIn>
-
-              <AnimateIn variant="fadeRight" delay={0.45}>
-                <div className="flex flex-col gap-3 mb-6">
-                  <GlassButton
-                    variant="primary"
-                    size="lg"
-                    icon={<MessageSquare size={18} />}
-                    href="/contact"
-                    className="w-full justify-center h-[52px]"
-                  >
-                    Request Quote
-                  </GlassButton>
-                  <GlassButton
-                    variant="secondary"
-                    size="md"
-                    icon={<FileDown size={18} />}
-                    href={COMPANY.catalogueUrl}
-                    className="w-full justify-center"
-                  >
-                    Download Catalogue
-                  </GlassButton>
-                  <a
-                    href={`tel:${COMPANY.phone}`}
-                    className="inline-flex items-center justify-center gap-2 text-primary font-medium text-[15px] py-2 hover:underline"
-                  >
-                    <Phone size={16} />
-                    Contact Sales Team
-                  </a>
                 </div>
               </AnimateIn>
             </div>
@@ -197,103 +280,100 @@ export function ProductDetailClient({
         </div>
       </section>
 
-      <section className="section-mesh-light py-12 md:py-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <AnimateIn variant="fadeUp" delay={0}>
-            <div
-              className="flex gap-1 mb-8 glass-panel rounded-full p-1.5 w-fit"
-              role="tablist"
-            >
-              {TABS.map((tab) => (
-                <button
-                  key={tab.key}
-                  role="tab"
-                  aria-selected={activeTab === tab.key}
-                  onClick={() => setActiveTab(tab.key)}
-                  className={cn(
-                    "px-5 py-2.5 text-sm font-medium transition-all duration-200 rounded-full cursor-pointer",
-                    activeTab === tab.key
-                      ? "gradient-primary text-white shadow-[0_2px_8px_rgba(197,39,37,0.25)]"
-                      : "text-text-muted hover:text-text-primary hover:bg-[rgba(0,0,0,0.04)]"
+      {/* ── Technical Specifications — always visible ── */}
+      {specEntries.length > 0 && (
+        <section className="section-mesh-light py-12 md:py-16">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <AnimateIn variant="fadeUp" delay={0}>
+              <h2 className="text-2xl md:text-[28px] font-bold text-text-primary mb-2">
+                Technical Specifications
+              </h2>
+              <p className="text-sm text-text-muted mb-8">
+                Full product details and technical data
+              </p>
+            </AnimateIn>
+
+            <AnimateIn variant="fadeUp" delay={0.05}>
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                {/* Split specs into two columns */}
+                <ProductSpecsTable
+                  specifications={Object.fromEntries(
+                    specEntries.slice(0, Math.ceil(specEntries.length / 2))
                   )}
-                >
-                  {tab.label}
-                </button>
-              ))}
-            </div>
-          </AnimateIn>
+                />
+                {specEntries.length > 1 && (
+                  <ProductSpecsTable
+                    specifications={Object.fromEntries(
+                      specEntries.slice(Math.ceil(specEntries.length / 2))
+                    )}
+                  />
+                )}
+              </div>
+            </AnimateIn>
+          </div>
+        </section>
+      )}
 
-          <AnimateIn variant="fadeUp" delay={0.1}>
-            <div role="tabpanel">
-              {activeTab === "description" && (
-                <div className="glass-elevated rounded-2xl p-6 md:p-8">
-                  <div className="prose prose-lg text-text-secondary leading-[1.7] max-w-none">
-                    <p>{product.description}</p>
-                    <h3>Key Features</h3>
-                    <ul>
-                      {specEntries.slice(0, 4).map(([key, value]) => (
-                        <li key={key}>
-                          <strong className="capitalize">
-                            {key.replace(/([A-Z])/g, " $1").trim()}:
-                          </strong>{" "}
-                          {value}
-                        </li>
-                      ))}
-                    </ul>
-                    <p>
-                      For detailed technical specifications, pricing, and bulk order
-                      inquiries, please contact our sales team or request a quote through
-                      our contact form.
-                    </p>
+      {/* ── Certifications & Compliance — data-driven ── */}
+      {certifications.length > 0 && (
+        <section className="bg-white py-12 md:py-16">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <AnimateIn variant="fadeUp" delay={0}>
+              <h2 className="text-2xl md:text-[28px] font-bold text-text-primary mb-2">
+                Certifications & Compliance
+              </h2>
+              <p className="text-sm text-text-muted mb-8">
+                Quality assurance and regulatory approvals
+              </p>
+            </AnimateIn>
+
+            <AnimateIn variant="fadeUp" delay={0.05}>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                {certifications.map((cert) => (
+                  <div
+                    key={cert.name}
+                    className="glass-panel glass-shine rounded-2xl p-5 flex gap-4 transition-all duration-300 hover:-translate-y-0.5"
+                  >
+                    <div className="flex items-center justify-center w-11 h-11 rounded-xl glass-panel shrink-0">
+                      <ShieldCheck size={20} className="text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="text-sm font-semibold text-text-primary mb-1">
+                        {cert.name}
+                      </h4>
+                      <p className="text-[13px] text-text-muted leading-relaxed">
+                        {cert.description}
+                      </p>
+                    </div>
                   </div>
-                </div>
-              )}
+                ))}
+              </div>
+            </AnimateIn>
+          </div>
+        </section>
+      )}
 
-              {activeTab === "specifications" && (
-                <ProductSpecsTable specifications={product.specifications} />
-              )}
-
-              {activeTab === "certifications" && (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {CERTIFICATIONS.map((cert) => {
-                    const CertIcon = cert.icon;
-                    return (
-                      <div
-                        key={cert.name}
-                        className="glass-panel glass-shine rounded-2xl p-5 flex gap-4 transition-all duration-300 hover:-translate-y-0.5"
-                      >
-                        <div className="flex items-center justify-center w-11 h-11 rounded-xl glass-panel shrink-0">
-                          <CertIcon size={20} className="text-primary" />
-                        </div>
-                        <div>
-                          <h4 className="text-sm font-semibold text-text-primary mb-1">
-                            {cert.name}
-                          </h4>
-                          <p className="text-[13px] text-text-muted leading-relaxed">
-                            {cert.description}
-                          </p>
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-              )}
-            </div>
-          </AnimateIn>
-        </div>
-      </section>
-
+      {/* ── Related Products ── */}
       {relatedProducts.length > 0 && (
         <section className="bg-white py-16 md:py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <AnimateIn variant="fadeUp" delay={0}>
-              <div className="mb-10">
-                <h2 className="text-2xl md:text-[28px] font-bold text-text-primary">
-                  Related Products
-                </h2>
-                <p className="text-sm text-text-muted mt-1">
-                  More from {category.name}
-                </p>
+              <div className="flex items-end justify-between mb-10">
+                <div>
+                  <h2 className="text-2xl md:text-[28px] font-bold text-text-primary">
+                    More in {category.name}
+                  </h2>
+                  <p className="text-sm text-text-muted mt-1">
+                    Compare similar products from our catalogue
+                  </p>
+                </div>
+                <Link
+                  href={`/products/${category.id}`}
+                  className="hidden sm:inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:text-primary/80 transition-colors border border-primary/20 rounded-full px-4 py-2 hover:bg-primary/5"
+                >
+                  View All
+                  <ArrowRight size={14} />
+                </Link>
               </div>
             </AnimateIn>
 
@@ -308,38 +388,52 @@ export function ProductDetailClient({
                 />
               ))}
             </ProductGrid>
+
+            {/* Mobile "View All" link */}
+            <div className="mt-8 text-center sm:hidden">
+              <Link
+                href={`/products/${category.id}`}
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:text-primary/80 transition-colors border border-primary/20 rounded-full px-5 py-2.5 hover:bg-primary/5"
+              >
+                View All {category.name}
+                <ArrowRight size={14} />
+              </Link>
+            </div>
           </div>
         </section>
       )}
 
-      <section className="gradient-primary relative overflow-hidden">
-        <div
-          className="absolute inset-0 opacity-[0.04]"
-          style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25 0h10v25h25v10H35v25H25V35H0V25h25z' fill='%23ffffff' fill-opacity='1'/%3E%3C/svg%3E")`,
-            backgroundSize: "60px 60px",
-          }}
-          aria-hidden="true"
-        />
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-0 md:h-20 flex flex-col md:flex-row items-center justify-between gap-4">
-          <AnimateIn variant="fadeLeft" delay={0}>
-            <p className="text-lg text-white font-medium text-center md:text-left">
-              Need help choosing the right product?
+      {/* ── Bottom CTA — reused component ── */}
+      <CatalogueCta variant="category" categoryName={category.name} />
+
+      {/* ── Mobile Sticky CTA Bar ── */}
+      <div
+        className={`fixed bottom-0 inset-x-0 z-50 lg:hidden transition-transform duration-300 ${
+          showStickyCta ? "translate-y-0" : "translate-y-full"
+        }`}
+      >
+        <div className="bg-white/95 backdrop-blur-lg border-t border-[rgba(0,0,0,0.08)] px-4 py-3 flex items-center gap-3">
+          <div className="flex-1 min-w-0">
+            <p className="text-sm font-semibold text-text-primary truncate">
+              {product.name}
             </p>
-          </AnimateIn>
-          <AnimateIn variant="fadeRight" delay={0.1}>
-            <GlassButton
-              variant="glass"
-              size="md"
-              icon={<ArrowRight size={16} />}
-              iconPosition="right"
-              href="/contact"
-            >
-              Talk to Our Experts
-            </GlassButton>
-          </AnimateIn>
+            <p className="text-xs text-text-muted">
+              {product.price
+                ? `AED ${product.price.toFixed(2)}`
+                : product.priceLabel}
+            </p>
+          </div>
+          <GlassButton
+            variant="primary"
+            size="md"
+            icon={<MessageSquare size={16} />}
+            href="/contact"
+            className="shrink-0"
+          >
+            Get Quote
+          </GlassButton>
         </div>
-      </section>
+      </div>
     </main>
   );
 }

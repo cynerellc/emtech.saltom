@@ -1,46 +1,70 @@
 "use client";
 
-import { Award, FileCheck, Shield, Globe, BadgeCheck } from "lucide-react";
+import Image from "next/image";
+import { useState } from "react";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { AnimateIn } from "@/components/ui/AnimateIn";
 
 const CERTIFICATIONS = [
   {
-    icon: Award,
+    image: "/images/about/certifications/iso-9001.png",
     name: "ISO 9001:2008",
     shortName: "ISO 9001",
     description:
       "Quality Management System certification ensuring consistent quality across all operations.",
   },
   {
-    icon: FileCheck,
+    image: "/images/about/certifications/iso-13485.png",
     name: "ISO 13485:2003",
     shortName: "ISO 13485",
     description:
       "Medical Device Quality Management System for safe, effective medical products.",
   },
   {
-    icon: Shield,
+    image: "/images/about/certifications/fda-registered.png",
     name: "FDA Registered",
     shortName: "FDA",
     description:
       "US Food and Drug Administration registered products meeting rigorous safety standards.",
   },
   {
-    icon: Globe,
+    image: "/images/about/certifications/eu-compliant.png",
     name: "EU Compliant",
     shortName: "EU/CE",
     description:
       "Full compliance with European Union Medical Device Directive requirements.",
   },
   {
-    icon: BadgeCheck,
+    image: "/images/about/certifications/moh-uae.png",
     name: "MOH UAE",
     shortName: "MOH",
     description:
       "Ministry of Health UAE approved facility and products for national distribution.",
   },
 ];
+
+function CertImage({ src, alt }: { src: string; alt: string }) {
+  const [error, setError] = useState(false);
+
+  if (error) {
+    return (
+      <div className="w-20 h-20 rounded-2xl gradient-primary flex items-center justify-center text-white font-bold text-lg">
+        {alt.charAt(0)}
+      </div>
+    );
+  }
+
+  return (
+    <Image
+      src={src}
+      alt={alt}
+      width={80}
+      height={80}
+      className="object-contain drop-shadow-lg transition-transform duration-300 group-hover:scale-110"
+      onError={() => setError(true)}
+    />
+  );
+}
 
 export function Certifications() {
   return (
@@ -83,41 +107,38 @@ export function Certifications() {
         </AnimateIn>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-          {CERTIFICATIONS.map((cert, i) => {
-            const Icon = cert.icon;
-            return (
-              <AnimateIn key={cert.name} delay={0.2 + i * 0.08}>
-                <div className="glass-panel-dark glass-shine rounded-3xl p-6 text-center transition-all duration-300 hover:-translate-y-1 h-full group relative overflow-hidden">
-                  <div
-                    className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
-                    style={{
-                      background: "radial-gradient(circle at center, rgba(197,39,37,0.08) 0%, transparent 70%)",
-                    }}
-                  />
+          {CERTIFICATIONS.map((cert, i) => (
+            <AnimateIn key={cert.name} delay={0.2 + i * 0.08}>
+              <div className="glass-panel-dark glass-shine rounded-3xl p-6 text-center transition-all duration-300 hover:-translate-y-1 h-full group relative overflow-hidden">
+                <div
+                  className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+                  style={{
+                    background: "radial-gradient(circle at center, rgba(197,39,37,0.08) 0%, transparent 70%)",
+                  }}
+                />
 
-                  <div className="relative z-10 flex flex-col items-center h-full">
-                    <div className="relative mb-5">
-                      <div
-                        className="absolute -inset-1.5 rounded-2xl opacity-30 group-hover:opacity-60 transition-opacity duration-300"
-                        style={{ background: "linear-gradient(135deg, #C52725, #CC4918)", filter: "blur(6px)" }}
-                      />
-                      <div className="relative w-14 h-14 rounded-2xl gradient-primary flex items-center justify-center">
-                        <Icon size={26} className="text-white" />
-                      </div>
-                    </div>
-
-                    <h3 className="text-base font-bold text-white mb-2 leading-tight">
-                      {cert.name}
-                    </h3>
-
-                    <p className="text-xs text-white/40 leading-relaxed line-clamp-3">
-                      {cert.description}
-                    </p>
+                <div className="relative z-10 flex flex-col items-center h-full">
+                  <div className="relative mb-5 w-20 h-20 flex items-center justify-center">
+                    <div
+                      className="absolute inset-0 rounded-full opacity-20 group-hover:opacity-40 transition-opacity duration-300"
+                      style={{
+                        background: "radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%)",
+                      }}
+                    />
+                    <CertImage src={cert.image} alt={cert.shortName} />
                   </div>
+
+                  <h3 className="text-base font-bold text-white mb-2 leading-tight">
+                    {cert.name}
+                  </h3>
+
+                  <p className="text-xs text-white/40 leading-relaxed line-clamp-3">
+                    {cert.description}
+                  </p>
                 </div>
-              </AnimateIn>
-            );
-          })}
+              </div>
+            </AnimateIn>
+          ))}
         </div>
       </div>
     </section>

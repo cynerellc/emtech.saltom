@@ -3,23 +3,26 @@
 import { AnimateIn } from "@/components/ui/AnimateIn";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionLabel } from "@/components/ui/SectionLabel";
-import { ShieldCheck, Truck, Headset } from "lucide-react";
+import Image from "next/image";
 
 const FEATURES = [
   {
-    icon: ShieldCheck,
+    image: "/images/why-choose-us/quality-assured.png",
+    alt: "Quality control inspector examining medical instruments",
     title: "Quality Assured",
     description:
       "Every product meets international standards including ISO 9001:2008 and ISO 13485:2003 certifications.",
   },
   {
-    icon: Truck,
+    image: "/images/why-choose-us/rapid-delivery.png",
+    alt: "Medical supply delivery van with packages at warehouse",
     title: "Rapid Delivery",
     description:
       "Our Ajman warehouse ensures 24-hour order fulfillment across the UAE and GCC region.",
   },
   {
-    icon: Headset,
+    image: "/images/why-choose-us/expert-support.png",
+    alt: "Biomedical engineer providing expert customer support",
     title: "Expert Support",
     description:
       "Dedicated sales and biomedical engineering team providing end-to-end customer support.",
@@ -71,41 +74,52 @@ export function WhyChooseUs() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-          {FEATURES.map((feature, index) => {
-            const Icon = feature.icon;
-            return (
-              <AnimateIn key={index} delay={0.2 + index * 0.08}>
-                <GlassCard
-                  variant="light"
-                  padding="lg"
-                  hover
-                  className="group/card h-full text-center glass-shine overflow-hidden"
-                >
+          {FEATURES.map((feature, index) => (
+            <AnimateIn key={index} delay={0.2 + index * 0.08}>
+              <GlassCard
+                variant="light"
+                padding="none"
+                hover
+                className="group/card h-full text-center glass-shine overflow-hidden"
+              >
+                <div
+                  className="absolute inset-0 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 pointer-events-none rounded-3xl"
+                  style={{
+                    background:
+                      "linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.15) 45%, rgba(255,255,255,0.25) 50%, rgba(255,255,255,0.15) 55%, transparent 60%)",
+                    backgroundSize: "200% 100%",
+                    animation: "shimmer 1.5s ease-in-out infinite",
+                  }}
+                />
+
+                <div className="relative z-[1] h-[200px] lg:h-[240px] flex items-end justify-center overflow-hidden">
                   <div
-                    className="absolute inset-0 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 pointer-events-none rounded-3xl"
+                    className="absolute inset-0 rounded-t-3xl"
                     style={{
                       background:
-                        "linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.15) 45%, rgba(255,255,255,0.25) 50%, rgba(255,255,255,0.15) 55%, transparent 60%)",
-                      backgroundSize: "200% 100%",
-                      animation: "shimmer 1.5s ease-in-out infinite",
+                        "radial-gradient(ellipse at 50% 100%, rgba(197,39,37,0.06) 0%, rgba(204,73,24,0.03) 40%, transparent 70%)",
                     }}
                   />
+                  <Image
+                    src={feature.image}
+                    alt={feature.alt}
+                    width={400}
+                    height={400}
+                    className="relative h-[85%] w-auto object-contain drop-shadow-[0_8px_24px_rgba(0,0,0,0.12)] transition-transform duration-500 group-hover/card:scale-105"
+                  />
+                </div>
 
-                  <div className="relative z-[1] w-16 h-16 rounded-full gradient-primary flex items-center justify-center mx-auto mb-6 opacity-90 shadow-[0_4px_20px_rgba(197,39,37,0.25)]">
-                    <Icon className="w-7 h-7 text-white" />
-                  </div>
-
-                  <h3 className="relative z-[1] text-[22px] font-semibold text-text-primary mb-3 leading-[1.3] tracking-[-0.01em]">
+                <div className="relative z-[1] px-8 pt-6 pb-10 lg:px-10 lg:pb-12">
+                  <h3 className="text-[22px] font-semibold text-text-primary mb-3 leading-[1.3] tracking-[-0.01em]">
                     {feature.title}
                   </h3>
-
-                  <p className="relative z-[1] text-[15px] text-text-muted leading-[1.6]">
+                  <p className="text-[15px] text-text-muted leading-[1.6]">
                     {feature.description}
                   </p>
-                </GlassCard>
-              </AnimateIn>
-            );
-          })}
+                </div>
+              </GlassCard>
+            </AnimateIn>
+          ))}
         </div>
       </div>
     </section>

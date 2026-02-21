@@ -39,7 +39,7 @@ export function CategoryPageClient({
 
   return (
     <main>
-      <section className="relative h-[40vh] min-h-[320px] flex items-end overflow-hidden">
+      <section className="relative h-[40vh] min-h-[420px] flex items-end overflow-hidden pt-28">
         <ParallaxBackground
           src={category.image}
           alt={`${category.name} medical products`}

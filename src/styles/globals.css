@@ -375,3 +375,203 @@ body {
 h1, h2, h3 {
   text-wrap: balance;
 }
+
+/* ═══════════════════════════════════════════════════════════════════
+   Scroll Cascade Theme System
+   Each section inherits the previous activated section's theme
+   until it scrolls into view and reveals its own.
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* Register CSS custom properties for smooth color transitions */
+@property --color-text-primary {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #1A1A2E;
+}
+
+@property --color-text-secondary {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #4A4A6A;
+}
+
+@property --color-text-muted {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #8A8AA0;
+}
+
+/* Cascade section wrapper — isolated stacking context */
+.cascade-section-wrapper {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Cascade overlay — sits between section bg (z-auto) and content (z-10) */
+.cascade-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* ── Overlay background variants ── */
+
+.cascade-bg-dark-base {
+  background: linear-gradient(180deg, #0A0A14 0%, #0F0F1A 100%);
+}
+
+.cascade-bg-light {
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 40%, rgba(248,249,252,0.8) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 60%, rgba(255,255,255,0.6) 0%, transparent 60%),
+    linear-gradient(180deg, #F8F9FC 0%, #FFFFFF 50%, #F8F9FC 100%);
+}
+
+.cascade-bg-dark {
+  background:
+    radial-gradient(ellipse 80% 60% at 30% 30%, rgba(197,39,37,0.03) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 80% at 70% 70%, rgba(204,73,24,0.02) 0%, transparent 60%),
+    linear-gradient(180deg, #0F0F1A 0%, #0A0A14 100%);
+}
+
+.cascade-bg-dark-products {
+  background: linear-gradient(180deg, #0F0F1A 0%, #0A0A14 100%);
+}
+
+.cascade-bg-secondary {
+  background:
+    radial-gradient(ellipse 70% 50% at 10% 20%, rgba(255,255,255,0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 60% at 85% 80%, rgba(0,0,0,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 50% 0%, rgba(224,90,42,0.3) 0%, transparent 70%),
+    linear-gradient(160deg, #CC4918 0%, #A33B13 55%, #8A3010 100%);
+}
+
+/* ── Dark cascade over light sections ──
+   Light sections use CSS variable-based text (text-text-primary, etc.)
+   Override variables to white when showing dark cascade overlay */
+
+[data-section-own-theme="light"][data-cascade-active="false"][data-cascade-text-theme="dark"] {
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: rgba(255, 255, 255, 0.7);
+  --color-text-muted: rgba(255, 255, 255, 0.5);
+  transition: --color-text-primary 0.5s, --color-text-secondary 0.5s, --color-text-muted 0.5s;
+}
+
+/* Restore default text colors when section is active */
+[data-section-own-theme="light"][data-cascade-active="true"] {
+  --color-text-primary: #1A1A2E;
+  --color-text-secondary: #4A4A6A;
+  --color-text-muted: #8A8AA0;
+  transition: --color-text-primary 0.5s, --color-text-secondary 0.5s, --color-text-muted 0.5s;
+}
+
+/* Glass panel → dark variant */
+[data-section-own-theme="light"][data-cascade-active="false"][data-cascade-text-theme="dark"] .glass-panel {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-section-own-theme="light"][data-cascade-active="false"][data-cascade-text-theme="dark"] .glass-panel:hover {
+  background: rgba(255, 255, 255, 0.09) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+[data-section-own-theme="light"][data-cascade-active="false"][data-cascade-text-theme="dark"] .glass-elevated {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+}
+
+/* ── Light cascade over dark sections ──
+   Dark sections use hardcoded text-white classes.
+   Override to dark colors when showing light cascade overlay */
+
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .text-white {
+  color: var(--color-text-primary) !important;
+}
+
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .text-white\/50 {
+  color: rgba(26, 26, 46, 0.65) !important;
+}
+
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .text-white\/60 {
+  color: rgba(26, 26, 46, 0.6) !important;
+}
+
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .text-white\/70 {
+  color: var(--color-text-secondary) !important;
+}
+
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .text-white\/80 {
+  color: var(--color-text-secondary) !important;
+}
+
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .text-white\/90 {
+  color: var(--color-text-primary) !important;
+}
+
+/* Override arbitrary rgba(255,255,255,...) text values */
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] [class*="text-[rgba(255"] {
+  color: var(--color-text-muted) !important;
+}
+
+/* Glass panel dark → light variant */
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .glass-panel-dark {
+  background: rgba(255, 255, 255, 0.55) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02), inset 0 1px 0 rgba(255, 255, 255, 0.6) !important;
+}
+
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .glass-panel-dark:hover {
+  background: rgba(255, 255, 255, 0.65) !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Dark section card backgrounds → light equivalents */
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] [class*="bg-[rgba(255,255,255"] {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] [class*="border-[rgba(255,255,255"] {
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* BrandPartners cards with inline glass backgrounds */
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .glass-shine[style] {
+  background: rgba(255, 255, 255, 0.55) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.6) !important;
+}
+
+/* SectionLabel bar override */
+[data-section-own-theme="dark"][data-cascade-active="false"][data-cascade-text-theme="light"] .bg-white\/40 {
+  background: linear-gradient(135deg, #C52725, #CC4918) !important;
+}
+
+/* ── Reduced motion: disable cascade entirely ── */
+@media (prefers-reduced-motion: reduce) {
+  .cascade-overlay {
+    display: none !important;
+  }
+
+  /* Reset light section text overrides so native theme shows */
+  [data-section-own-theme="light"][data-cascade-active="false"][data-cascade-text-theme="dark"] {
+    --color-text-primary: #1A1A2E;
+    --color-text-secondary: #4A4A6A;
+    --color-text-muted: #8A8AA0;
+  }
+
+  /* Reset glass overrides */
+  [data-section-own-theme="light"][data-cascade-active="false"][data-cascade-text-theme="dark"] .glass-panel {
+    background: rgba(255, 255, 255, 0.55) !important;
+    border-color: rgba(255, 255, 255, 0.45) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02), inset 0 1px 0 rgba(255, 255, 255, 0.6) !important;
+  }
+
+  [data-section-own-theme="light"][data-cascade-active="false"][data-cascade-text-theme="dark"] .glass-elevated {
+    background: rgba(255, 255, 255, 0.65) !important;
+    border-color: rgba(255, 255, 255, 0.55) !important;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.7) !important;
+  }
+}
