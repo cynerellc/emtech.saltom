@@ -109,7 +109,7 @@ export function WhyChooseUs() {
                   />
                 </div>
 
-                <div className="relative z-[1] px-8 pt-6 pb-10 lg:px-10 lg:pb-12">
+                <div className="relative z-[1] px-5 pt-5 pb-8 md:px-8 md:pt-6 md:pb-10 lg:px-10 lg:pb-12">
                   <h3 className="text-[22px] font-semibold text-text-primary mb-3 leading-[1.3] tracking-[-0.01em]">
                     {feature.title}
                   </h3>

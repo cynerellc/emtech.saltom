@@ -30,7 +30,7 @@ export function CtaBanner() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <AnimateIn variant="scaleUp">
           <div className="text-center max-w-[720px] mx-auto">
-            <div className="glass-elevated-dark rounded-3xl px-8 py-12 md:px-14 md:py-16">
+            <div className="glass-elevated-dark rounded-3xl px-5 py-10 md:px-14 md:py-16">
               <AnimateIn delay={0.1}>
                 <h2 className="text-[32px] md:text-[48px] font-bold text-white leading-[1.15] tracking-[-0.02em] mb-5">
                   Ready to Equip Your{" "}

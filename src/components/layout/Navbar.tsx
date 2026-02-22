@@ -70,7 +70,7 @@ export function Navbar() {
         )}
       >
         <div className="max-w-[1440px] mx-auto h-full flex items-center justify-between px-6 lg:px-20 text-xs">
-          <div className="flex items-center gap-5">
+          <div className="flex items-center gap-3 sm:gap-5">
             <a
               href={`tel:${COMPANY.phone}`}
               className="flex items-center gap-1.5 hover:text-white transition-colors"

@@ -28,7 +28,7 @@ function PartnerCard({
   return (
     <AnimateIn variant="scaleUp" delay={0.05 * index}>
       <div
-        className="group glass-shine relative rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-1.5"
+        className="group glass-shine relative rounded-2xl p-4 md:p-6 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-1.5"
         style={{
           background: "rgba(255, 255, 255, 0.12)",
           backdropFilter: "blur(24px) saturate(1.4)",
@@ -46,7 +46,7 @@ function PartnerCard({
           }}
         />
 
-        <div className="relative w-full h-20 flex items-center justify-center mb-4 rounded-xl px-4 bg-white/90">
+        <div className="relative w-full h-16 md:h-20 flex items-center justify-center mb-3 md:mb-4 rounded-xl px-3 md:px-4 bg-white/90">
           {imgError ? (
             <div className="w-14 h-14 rounded-xl gradient-primary flex items-center justify-center">
               <span className="text-lg font-bold text-white">{initials}</span>

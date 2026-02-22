@@ -16,9 +16,9 @@ export default function NotFound() {
 
       <div className="relative z-10 w-full max-w-lg">
         <AnimateIn variant="scaleUp">
-          <div className="glass-elevated rounded-3xl p-8 md:p-10 text-center">
+          <div className="glass-elevated rounded-3xl p-6 sm:p-8 md:p-10 text-center">
             <AnimateIn variant="blurUp">
-              <p className="text-[120px] md:text-[160px] font-extrabold leading-none tracking-tight gradient-text-primary mb-2 select-none">
+              <p className="text-[100px] sm:text-[120px] md:text-[160px] font-extrabold leading-none tracking-tight gradient-text-primary mb-2 select-none">
                 404
               </p>
             </AnimateIn>

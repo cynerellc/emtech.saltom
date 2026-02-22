@@ -76,6 +76,7 @@ export function AboutCTA() {
               href="/contact"
               icon={<ArrowRight size={18} />}
               iconPosition="right"
+              className="w-full sm:w-auto justify-center"
             >
               Contact Our Team
             </GlassButton>
@@ -85,6 +86,7 @@ export function AboutCTA() {
               href={COMPANY.catalogueUrl}
               icon={<Download size={18} />}
               iconPosition="left"
+              className="w-full sm:w-auto justify-center"
             >
               Download Catalogue
             </GlassButton>

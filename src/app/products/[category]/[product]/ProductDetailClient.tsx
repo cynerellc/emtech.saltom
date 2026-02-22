@@ -146,7 +146,7 @@ export function ProductDetailClient({
   return (
     <main>
       {/* ── Hero: Breadcrumb + Image | Info + CTA ── */}
-      <section className="section-mesh-light pt-36 pb-10 md:pt-40 md:pb-16">
+      <section className="section-mesh-light pt-28 pb-8 md:pt-40 md:pb-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimateIn variant="fadeUp" delay={0}>
             <Breadcrumb
@@ -328,11 +328,11 @@ export function ProductDetailClient({
             </AnimateIn>
 
             <AnimateIn variant="fadeUp" delay={0.05}>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
                 {certifications.map((cert) => (
                   <div
                     key={cert.name}
-                    className="glass-panel glass-shine rounded-2xl p-5 flex gap-4 transition-all duration-300 hover:-translate-y-0.5"
+                    className="glass-panel glass-shine rounded-2xl p-4 sm:p-5 flex gap-3 sm:gap-4 transition-all duration-300 hover:-translate-y-0.5"
                   >
                     <div className="flex items-center justify-center w-11 h-11 rounded-xl glass-panel shrink-0">
                       <ShieldCheck size={20} className="text-primary" />

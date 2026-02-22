@@ -51,7 +51,7 @@ export function ProductsPageClient({ categories }: ProductsPageClientProps) {
           </AnimateIn>
 
           <AnimateIn variant="fadeUp" delay={0.1}>
-            <h1 className="text-4xl md:text-[56px] font-extrabold text-white leading-tight mb-4">
+            <h1 className="text-3xl sm:text-4xl md:text-[56px] font-extrabold text-white leading-tight mb-4">
               Our Product <span className="gradient-text-primary">Range</span>
             </h1>
           </AnimateIn>

@@ -66,12 +66,12 @@ export function ProductImageGallery({
               </span>
             </div>
           ) : (
-            <div className="absolute inset-0 p-8 transition-opacity duration-300">
+            <div className="absolute inset-0 p-4 md:p-8 transition-opacity duration-300">
               <Image
                 src={images[activeIndex]}
                 alt={`${productName} - Image ${activeIndex + 1}`}
                 fill
-                className="object-contain p-8"
+                className="object-contain p-4 md:p-8"
                 sizes="(max-width: 768px) 100vw, 50vw"
                 priority
                 onError={() => handleImageError(activeIndex)}

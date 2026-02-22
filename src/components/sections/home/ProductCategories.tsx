@@ -52,7 +52,7 @@ function CategoryImage({
 
 export function ProductCategories() {
   return (
-    <section className="relative py-24 lg:py-32 overflow-hidden section-mesh-dark-products">
+    <section className="relative py-16 md:py-24 lg:py-32 overflow-hidden section-mesh-dark-products">
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header — centered */}
         <div className="text-center mb-16">
@@ -74,7 +74,7 @@ export function ProductCategories() {
         </div>
 
         {/* Category grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 mb-14">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 lg:gap-6 mb-14">
           {categories.map((category, i) => (
             <AnimateIn
               key={category.id}

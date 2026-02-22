@@ -86,11 +86,11 @@ export function Partners() {
           </p>
         </AnimateIn>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
           {PARTNERS.map((partner, i) => (
             <AnimateIn key={partner.name} delay={0.2 + i * 0.08}>
               <div className="glass-panel glass-shine rounded-3xl h-full group transition-all duration-300 hover:-translate-y-1">
-                <div className="p-6 flex flex-col h-full">
+                <div className="p-4 sm:p-5 lg:p-6 flex flex-col h-full">
                   <div className="relative h-16 mb-5 flex items-center justify-center">
                     <PartnerLogo partner={partner} />
                   </div>

@@ -21,7 +21,7 @@ export function MoreProductsCard({
     <Link
       href={`/products/${categorySlug}`}
       className={cn(
-        "group relative flex flex-col justify-between rounded-3xl min-h-[280px] overflow-hidden",
+        "group relative flex flex-col justify-between rounded-3xl min-h-[220px] sm:min-h-[280px] overflow-hidden",
         "border border-[rgba(197,39,37,0.2)] bg-gradient-to-br from-[rgba(197,39,37,0.04)] to-[rgba(204,73,24,0.06)]",
         "transition-all duration-350 cursor-pointer",
         "hover:-translate-y-1.5 hover:shadow-[0_16px_48px_rgba(197,39,37,0.14)]",
@@ -51,7 +51,7 @@ export function MoreProductsCard({
             Full catalogue
           </span>
         </div>
-        <div className="text-[42px] font-extrabold leading-none tracking-tight gradient-text-primary">
+        <div className="text-[32px] sm:text-[42px] font-extrabold leading-none tracking-tight gradient-text-primary">
           {productCount}
         </div>
         <div className="text-sm text-text-secondary mt-1">

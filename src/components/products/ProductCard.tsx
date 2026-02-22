@@ -74,7 +74,7 @@ export function ProductCard({
             </span>
           </div>
         ) : (
-          <div className="absolute inset-0 p-6 md:p-4 transition-transform duration-500 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] group-hover:scale-[1.06]">
+          <div className="absolute inset-0 p-3 sm:p-4 transition-transform duration-500 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] group-hover:scale-[1.06]">
             <Image
               src={product.image}
               alt={`${product.name} - ${categoryName}`}
@@ -87,7 +87,7 @@ export function ProductCard({
         )}
       </div>
 
-      <div className="p-5 pb-6 md:p-4 md:pb-5">
+      <div className="p-3.5 pb-4 sm:p-4 sm:pb-5">
         <GlassPill
           variant={isLight ? "default" : "dark"}
           size="sm"
@@ -99,7 +99,7 @@ export function ProductCard({
 
         <h3
           className={cn(
-            "text-[17px] md:text-[15px] font-semibold leading-[1.3] mb-1.5 line-clamp-2",
+            "text-sm sm:text-[15px] font-semibold leading-[1.3] mb-1.5 line-clamp-2",
             isLight ? "text-text-primary" : "text-white"
           )}
         >

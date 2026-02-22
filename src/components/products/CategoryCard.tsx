@@ -103,15 +103,15 @@ export function CategoryCard({
     <Link
       href={`/products/${category.id}`}
       className={cn(
-        "group block text-center rounded-3xl min-h-[180px] p-10 px-6 transition-all duration-350 cursor-pointer",
+        "group block text-center rounded-3xl min-h-[140px] sm:min-h-[180px] p-6 sm:p-10 px-5 sm:px-6 transition-all duration-350 cursor-pointer",
         isLight ? "glass-panel glass-shine" : "glass-panel-dark glass-shine",
         "hover:-translate-y-2 hover:shadow-[0_16px_48px_rgba(197,39,37,0.15),0_8px_24px_rgba(0,0,0,0.08)] hover:border-[rgba(197,39,37,0.2)]",
         "focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2",
         className
       )}
     >
-      <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[rgba(197,39,37,0.1)] border border-[rgba(197,39,37,0.08)] mb-4 transition-transform duration-350 group-hover:scale-110">
-        <IconComponent size={28} className="text-primary" />
+      <div className="inline-flex items-center justify-center w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-[rgba(197,39,37,0.1)] border border-[rgba(197,39,37,0.08)] mb-4 transition-transform duration-350 group-hover:scale-110">
+        <IconComponent className="text-primary size-5 sm:size-7" />
       </div>
 
       <h3

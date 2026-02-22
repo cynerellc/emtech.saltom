@@ -130,7 +130,7 @@ export function HeroSection() {
   }, []);
 
   return (
-    <section className="relative w-full h-[95vh] min-h-[700px] flex items-end overflow-hidden">
+    <section className="relative w-full h-[95vh] min-h-[600px] md:min-h-[700px] flex items-end overflow-hidden">
       {/* Background image carousel */}
       <div ref={containerRef} className="absolute inset-0 overflow-hidden">
         <div
@@ -197,7 +197,7 @@ export function HeroSection() {
       </div>
 
       {/* Main content */}
-      <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 md:px-12 lg:px-20 pb-28 md:pb-36">
+      <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 md:px-12 lg:px-20 pb-[10rem] md:pb-36">
         {/* Slide text — grows upward; CTA stays fixed below */}
         <AnimateIn variant="blurUp" delay={0.3}>
           <div
@@ -211,7 +211,7 @@ export function HeroSection() {
               }}
             >
               <h1
-                className="text-[28px] sm:text-[34px] md:text-[44px] lg:text-[56px] xl:text-[64px] font-extrabold text-white leading-[1.08] tracking-[-0.03em] max-w-[800px] mb-4 md:mb-6"
+                className="text-[34px] sm:text-[34px] md:text-[44px] lg:text-[56px] xl:text-[64px] font-extrabold text-white leading-[1.08] tracking-[-0.03em] max-w-[800px] mb-4 md:mb-6"
                 style={{ textShadow: "0 2px 16px rgba(0,0,0,0.45), 0 1px 3px rgba(0,0,0,0.3)" }}
               >
                 {HERO_SLIDES[displayedSlide].title}{" "}
@@ -226,7 +226,7 @@ export function HeroSection() {
                 </span>
               </h1>
               <p
-                className="text-[13px] sm:text-sm md:text-base lg:text-lg text-[rgba(255,255,255,0.7)] max-w-[500px] leading-[1.7]"
+                className="text-[15px] sm:text-sm md:text-base lg:text-lg text-[rgba(255,255,255,0.7)] max-w-[500px] leading-[1.7]"
                 style={{ textShadow: "0 1px 10px rgba(0,0,0,0.4), 0 1px 2px rgba(0,0,0,0.25)" }}
               >
                 {HERO_SLIDES[displayedSlide].description}
@@ -237,13 +237,14 @@ export function HeroSection() {
 
         {/* CTA Buttons — fixed position, unaffected by text height changes */}
         <AnimateIn variant="fadeUp" delay={0.7}>
-          <div className="flex flex-wrap items-center gap-4 mt-10 md:mt-12">
+          <div className="flex flex-wrap items-center gap-3 sm:gap-4 mt-8 md:mt-12">
             <GlassButton
               variant="primary"
               size="lg"
               href="/products"
               icon={<ArrowRight className="w-4 h-4" />}
               iconPosition="right"
+              className="w-full sm:w-auto justify-center"
             >
               Explore Products
             </GlassButton>
@@ -252,6 +253,7 @@ export function HeroSection() {
               size="lg"
               href={COMPANY.catalogueUrl}
               icon={<Download className="w-4 h-4" />}
+              className="w-full sm:w-auto justify-center"
             >
               Download Catalogue
             </GlassButton>
@@ -264,7 +266,8 @@ export function HeroSection() {
       <AnimateIn
         variant="fadeUp"
         delay={1.1}
-        className="absolute bottom-28 md:bottom-32 right-6 md:right-12 lg:right-20 z-10"
+        triggerStart="top 110%"
+        className="absolute bottom-10 md:bottom-32 left-1/2 -translate-x-1/2 md:translate-x-0 md:left-auto right-auto md:right-12 lg:right-20 z-10"
       >
         <div className="relative">
           {/* Floating number circle */}

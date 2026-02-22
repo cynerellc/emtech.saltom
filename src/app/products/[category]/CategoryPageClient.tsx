@@ -35,7 +35,7 @@ export function CategoryPageClient({
 
   return (
     <main>
-      <section className="relative h-[40vh] min-h-[420px] flex items-end overflow-hidden pt-28">
+      <section className="relative h-[40vh] min-h-[340px] md:min-h-[420px] flex items-end overflow-hidden pt-28">
         <ParallaxBackground
           src={category.image}
           alt={`${category.name} medical products`}
@@ -90,7 +90,7 @@ export function CategoryPageClient({
 
       <section className="section-mesh-light py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-12 lg:gap-16">
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-8 lg:gap-16">
             <AnimateIn variant="fadeLeft" delay={0}>
               <div>
                 <h2 className="text-[28px] md:text-[32px] font-bold text-text-primary mb-6">

@@ -136,7 +136,7 @@ export function FeaturedProducts() {
               <button
                 key={tab.id}
                 onClick={() => handleTabSwitch(tab.id)}
-                className={`inline-flex items-center rounded-full px-5 py-2 text-sm font-medium transition-all duration-300 cursor-pointer ${
+                className={`inline-flex items-center rounded-full px-3 sm:px-5 py-2 text-sm font-medium transition-all duration-300 cursor-pointer ${
                   activeTab === tab.id
                     ? "gradient-primary text-white shadow-[0_4px_16px_rgba(197,39,37,0.25)]"
                     : "glass-panel text-text-secondary hover:bg-[rgba(255,255,255,0.75)]"
@@ -150,7 +150,7 @@ export function FeaturedProducts() {
 
         <div
           ref={gridRef}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+          className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"
         >
           {products.map((product) => (
             <Link
@@ -170,7 +170,7 @@ export function FeaturedProducts() {
                   )}
                 </div>
 
-                <div className="p-5 flex flex-col flex-grow">
+                <div className="p-3.5 sm:p-5 flex flex-col flex-grow">
                   <GlassPill
                     variant="light"
                     size="sm"
@@ -179,11 +179,11 @@ export function FeaturedProducts() {
                     {product.brand}
                   </GlassPill>
 
-                  <h3 className="text-base font-semibold text-text-primary mb-2 leading-[1.3] line-clamp-2">
+                  <h3 className="text-sm sm:text-base font-semibold text-text-primary mb-2 leading-[1.3] line-clamp-2">
                     {product.name}
                   </h3>
 
-                  <p className="text-sm text-text-muted leading-[1.6] line-clamp-2 mb-4 flex-grow">
+                  <p className="text-sm text-text-muted leading-[1.6] line-clamp-2 mb-4 flex-grow hidden sm:block">
                     {product.description}
                   </p>
 

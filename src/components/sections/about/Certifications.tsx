@@ -109,7 +109,7 @@ export function Certifications() {
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
           {CERTIFICATIONS.map((cert, i) => (
             <AnimateIn key={cert.name} delay={0.2 + i * 0.08}>
-              <div className="glass-panel-dark glass-shine rounded-3xl p-6 text-center transition-all duration-300 hover:-translate-y-1 h-full group relative overflow-hidden">
+              <div className="glass-panel-dark glass-shine rounded-3xl p-4 sm:p-5 lg:p-6 text-center transition-all duration-300 hover:-translate-y-1 h-full group relative overflow-hidden">
                 <div
                   className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
                   style={{

@@ -84,15 +84,15 @@
 }
 
 @keyframes heroNumberIn {
-  0% { opacity: 0; transform: translateY(12px) scale(0.3); filter: blur(4px); }
-  50% { opacity: 0.8; transform: translateY(-3px) scale(1.05); filter: blur(0px); }
-  70% { transform: translateY(1px) scale(0.97); }
-  100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0px); }
+  0% { opacity: 0; transform: translateX(-50%) translateY(12px) scale(0.3); filter: blur(4px); }
+  50% { opacity: 0.8; transform: translateX(-50%) translateY(-3px) scale(1.05); filter: blur(0px); }
+  70% { transform: translateX(-50%) translateY(1px) scale(0.97); }
+  100% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); filter: blur(0px); }
 }
 
 @keyframes heroNumberOut {
-  0% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0px); }
-  100% { opacity: 0; transform: translateY(-10px) scale(0.3); filter: blur(4px); }
+  0% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); filter: blur(0px); }
+  100% { opacity: 0; transform: translateX(-50%) translateY(-10px) scale(0.3); filter: blur(4px); }
 }
 
 @keyframes glassShine {
@@ -144,6 +144,18 @@ body {
 .section-trust-indicators,
 .cascade-section-wrapper[data-section-id="trust-indicators"] {
   background-color: #0D0E14;
+}
+
+.trust-indicators-offset {
+  transform: translateY(-10vh);
+  margin-bottom: -10vh;
+}
+
+@media (max-width: 767px) {
+  .trust-indicators-offset {
+    transform: translateY(-40px);
+    margin-bottom: -40px;
+  }
 }
 
 /* ─── Apple Liquid Glass Design System ─── */

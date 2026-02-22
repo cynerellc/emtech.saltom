@@ -12,15 +12,15 @@ export function MapSection() {
   return (
     <div className="h-full">
       <AnimateIn variant="fadeUp">
-        <h2 className="text-[28px] font-bold text-text-primary mb-4">
+        <h2 className="text-[22px] sm:text-[28px] font-bold text-text-primary mb-4">
           Our{" "}
           <span className="gradient-text-primary">Location</span>
         </h2>
       </AnimateIn>
 
       <AnimateIn variant="fadeRight" delay={0.1}>
-        <div className="glass-panel rounded-3xl overflow-hidden min-h-[480px]">
-          <div className="relative h-full flex flex-col min-h-[480px]">
+        <div className="glass-panel rounded-3xl overflow-hidden min-h-[320px] md:min-h-[480px]">
+          <div className="relative h-full flex flex-col min-h-[320px] md:min-h-[480px]">
             <div
               className="flex-1 relative overflow-hidden"
               style={{

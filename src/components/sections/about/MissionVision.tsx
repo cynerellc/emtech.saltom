@@ -45,7 +45,7 @@ export function MissionVision() {
           <AnimateIn delay={0.2}>
             <div className="glass-panel glass-shine rounded-3xl overflow-hidden h-full">
               <div className="h-1 gradient-primary" />
-              <div className="p-8 sm:p-10 lg:p-12 flex flex-col h-full">
+              <div className="p-6 sm:p-8 md:p-10 lg:p-12 flex flex-col h-full">
                 <div className="w-14 h-14 rounded-2xl gradient-primary flex items-center justify-center mb-6">
                   <Target size={28} className="text-white" />
                 </div>
@@ -70,7 +70,7 @@ export function MissionVision() {
           <AnimateIn delay={0.28}>
             <div className="glass-panel glass-shine rounded-3xl overflow-hidden h-full">
               <div className="h-1 gradient-primary" />
-              <div className="p-8 sm:p-10 lg:p-12 flex flex-col h-full">
+              <div className="p-6 sm:p-8 md:p-10 lg:p-12 flex flex-col h-full">
                 <div className="w-14 h-14 rounded-2xl gradient-primary flex items-center justify-center mb-6">
                   <Eye size={28} className="text-white" />
                 </div>
@@ -99,7 +99,7 @@ export function MissionVision() {
             const Icon = value.icon;
             return (
               <AnimateIn key={value.label} delay={0.2 + i * 0.08}>
-                <div className="glass-panel glass-shine rounded-2xl group flex flex-col items-center text-center p-5 sm:p-6 transition-all duration-300 hover:-translate-y-0.5">
+                <div className="glass-panel glass-shine rounded-2xl group flex flex-col items-center text-center p-4 sm:p-5 md:p-6 transition-all duration-300 hover:-translate-y-0.5">
                   <div
                     className="w-12 h-12 rounded-xl flex items-center justify-center mb-3 transition-transform duration-300 group-hover:scale-110"
                     style={{ background: "rgba(197, 39, 37, 0.08)" }}

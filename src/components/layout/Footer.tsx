@@ -101,7 +101,7 @@ export function Footer() {
                 {COMPANY.tagline}. Trusted by hospitals, clinics, and pharmacies
                 across the UAE and Middle East since {COMPANY.established}.
               </p>
-              <div className="flex items-center gap-3 pt-1">
+              <div className="flex flex-wrap items-center gap-3 pt-1">
                 <span className="text-[11px] text-white/25 uppercase tracking-[0.12em] font-medium">
                   Est. {COMPANY.established}
                 </span>
@@ -240,7 +240,7 @@ export function Footer() {
               &copy; {new Date().getFullYear()} {COMPANY.name}. All rights
               reserved.
             </p>
-            <div className="flex items-center gap-5">
+            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-5">
               <Link
                 href="/contact"
                 className="text-[12px] text-white/25 hover:text-white/45 transition-colors"

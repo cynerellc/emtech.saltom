@@ -75,7 +75,7 @@ export default function ContactPage() {
           <Breadcrumb items={breadcrumbItems} light />
 
           <AnimateIn variant="fadeUp">
-            <h1 className="text-[40px] md:text-[56px] font-extrabold text-white leading-[1.1] tracking-[-0.02em] mb-4">
+            <h1 className="text-[30px] sm:text-[40px] md:text-[56px] font-extrabold text-white leading-[1.1] tracking-[-0.02em] mb-4">
               Get{" "}
               <span className="gradient-text-primary">in Touch</span>
             </h1>
@@ -104,7 +104,7 @@ export default function ContactPage() {
       <section className="section-mesh-dark py-20 lg:py-24 relative overflow-hidden">
         <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 lg:px-20">
           <AnimateIn variant="scaleUp">
-            <div className="glass-panel-dark rounded-3xl p-8 md:p-10 max-w-6xl mx-auto">
+            <div className="glass-panel-dark rounded-3xl p-5 sm:p-6 md:p-10 max-w-6xl mx-auto">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12">
                 <div>
                   <h3 className="text-[22px] font-semibold text-white mb-8">

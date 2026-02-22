@@ -111,8 +111,7 @@ export function TrustIndicators() {
   return (
     <section className="relative z-10 w-full">
       <div
-        className="relative max-w-[1440px] mx-auto px-6 md:px-12 lg:px-20"
-        style={{ transform: "translateY(-10vh)", marginBottom: "-10vh" }}
+        className="relative max-w-[1440px] mx-auto px-6 md:px-12 lg:px-20 trust-indicators-offset"
       >
         <div
           className="relative rounded-2xl overflow-hidden mb-[68px]"
@@ -154,7 +153,7 @@ export function TrustIndicators() {
 
                     {Icon && (
                       <div
-                        className="mb-2 group-hover:scale-110"
+                        className="mb-2 group-hover:scale-110 w-12 h-12 sm:w-auto sm:h-auto [&>svg]:w-full [&>svg]:h-full sm:[&>svg]:w-[72px] sm:[&>svg]:h-[72px]"
                         style={{
                           opacity: mounted ? 1 : 0,
                           transform: mounted ? "scale(1) translateY(0)" : "scale(0.5) translateY(10px)",
@@ -169,7 +168,7 @@ export function TrustIndicators() {
                         end={num}
                         suffix={suffix}
                         duration={2}
-                        className="text-[36px] md:text-[52px] font-extrabold text-white leading-none tracking-[-0.02em]"
+                        className="text-[28px] sm:text-[36px] md:text-[52px] font-extrabold text-white leading-none tracking-[-0.02em]"
                       />
                       <span className="text-[12px] md:text-[13px] text-[rgba(255,255,255,0.55)] uppercase tracking-[0.1em] font-medium">
                         {stat.label}

@@ -166,7 +166,7 @@ export function ContactForm() {
     <AnimateIn variant="fadeLeft">
       <div className="glass-elevated rounded-3xl p-6 md:p-8">
         <AnimateIn variant="fadeUp">
-          <h2 className="text-[36px] font-bold text-text-primary mb-2">
+          <h2 className="text-[26px] sm:text-[30px] md:text-[36px] font-bold text-text-primary mb-2">
             Send Us a{" "}
             <span className="gradient-text-primary">Message</span>
           </h2>

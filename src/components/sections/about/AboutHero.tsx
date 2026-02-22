@@ -56,7 +56,7 @@ export function AboutHero() {
         </AnimateIn>
 
         <AnimateIn variant="fadeUp" delay={0.1}>
-          <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold leading-[1.1] mb-3">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[64px] font-extrabold leading-[1.1] mb-3">
             {headlineWords.map((word, i) => (
               <span key={i} className="inline-block mr-[0.25em] text-white">
                 {word}
@@ -72,7 +72,7 @@ export function AboutHero() {
         </AnimateIn>
 
         <AnimateIn variant="fadeUp" delay={0.2}>
-          <p className="text-lg lg:text-xl text-white/60 max-w-[640px] mb-10 leading-relaxed">
+          <p className="text-base sm:text-lg lg:text-xl text-white/60 max-w-[640px] mb-10 leading-relaxed">
             From a vision to serve society with quality medical products to
             becoming a trusted partner for hundreds of healthcare institutions
             across the Middle East.
@@ -84,9 +84,9 @@ export function AboutHero() {
             const Icon = stat.icon;
             return (
               <AnimateIn key={stat.label} variant="scaleUp" delay={0.3 + i * 0.08}>
-                <div className="glass-elevated-dark flex items-center gap-3 px-5 py-3 rounded-2xl">
-                  <div className="w-9 h-9 rounded-xl gradient-primary flex items-center justify-center flex-shrink-0">
-                    <Icon size={18} className="text-white" />
+                <div className="glass-elevated-dark flex items-center gap-2 sm:gap-3 px-3 py-2 sm:px-5 sm:py-3 rounded-2xl">
+                  <div className="w-7 h-7 sm:w-9 sm:h-9 rounded-xl gradient-primary flex items-center justify-center flex-shrink-0">
+                    <Icon className="text-white size-4 sm:size-[18px]" />
                   </div>
                   <div>
                     <div className="text-lg font-bold text-white leading-none">

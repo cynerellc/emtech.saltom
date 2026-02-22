@@ -101,8 +101,8 @@ export function Team() {
           {TEAM_MEMBERS.map((member, i) => (
             <AnimateIn key={member.name} delay={0.2 + i * 0.08}>
               <div className="group">
-                <div className="glass-panel glass-shine rounded-3xl p-6 lg:p-8 text-center transition-all duration-300 hover:-translate-y-1">
-                  <div className="relative w-28 h-28 lg:w-36 lg:h-36 mx-auto mb-5">
+                <div className="glass-panel glass-shine rounded-3xl p-4 sm:p-5 lg:p-8 text-center transition-all duration-300 hover:-translate-y-1">
+                  <div className="relative w-20 h-20 sm:w-28 sm:h-28 lg:w-36 lg:h-36 mx-auto mb-4 sm:mb-5">
                     <div
                       className="absolute -inset-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                       style={{

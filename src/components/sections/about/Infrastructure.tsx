@@ -60,7 +60,7 @@ export function Infrastructure() {
           <div className="w-full lg:w-[48%] glass-elevated-dark rounded-3xl overflow-hidden">
             <div className="h-[2px] gradient-primary" />
 
-            <div className="p-8 sm:p-10 lg:p-12">
+            <div className="p-6 sm:p-8 md:p-10 lg:p-12">
               <AnimateIn variant="fadeUp" delay={0.1}>
                 <SectionLabel light>OUR FACILITY</SectionLabel>
               </AnimateIn>

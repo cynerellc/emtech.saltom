@@ -168,7 +168,7 @@ export function AboutPreview() {
               </div>
 
               {/* Key points overlaying image bottom */}
-              <div className="relative z-10 -mt-16 mx-3 sm:mx-4 flex flex-col sm:flex-row gap-2.5">
+              <div className="relative z-10 -mt-10 sm:-mt-16 mx-3 sm:mx-4 flex flex-col sm:flex-row gap-2.5">
                 {KEY_POINTS.map((point, index) => {
                   const Icon = point.icon;
                   return (
@@ -217,7 +217,7 @@ export function AboutPreview() {
             </AnimateIn>
 
             <AnimateIn delay={0.1}>
-              <h2 className="text-[32px] md:text-[48px] font-bold text-text-primary leading-[1.15] tracking-[-0.02em] mb-6">
+              <h2 className="text-[26px] sm:text-[32px] md:text-[48px] font-bold text-text-primary leading-[1.15] tracking-[-0.02em] mb-6">
                 Your Trusted Partner in{" "}
                 <span className="gradient-text-primary">Healthcare Excellence</span>
               </h2>

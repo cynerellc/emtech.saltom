@@ -79,7 +79,7 @@ export function CompanyStory() {
               </div>
 
               <div
-                className="absolute -bottom-6 -left-4 sm:-bottom-8 sm:-left-8 w-[42%] rounded-2xl overflow-hidden z-10"
+                className="absolute -bottom-6 -left-2 sm:-bottom-8 sm:-left-8 w-[42%] rounded-2xl overflow-hidden z-10"
                 style={{
                   border: "3px solid rgba(255, 255, 255, 0.8)",
                   boxShadow: "0 12px 40px rgba(0, 0, 0, 0.15)",

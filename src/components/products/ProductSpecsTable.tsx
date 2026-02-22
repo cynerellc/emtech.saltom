@@ -46,10 +46,10 @@ export function ProductSpecsTable({
                 i % 2 === 1 && "bg-[rgba(0,0,0,0.02)]"
               )}
             >
-              <td className="px-5 py-3.5 text-sm text-text-muted font-medium md:w-[40%] block md:table-cell">
+              <td className="px-4 py-2.5 md:px-5 md:py-3.5 text-sm text-text-muted font-medium md:w-[40%] block md:table-cell">
                 {formatSpecKey(key)}
               </td>
-              <td className="px-5 pb-3.5 md:py-3.5 text-sm font-semibold text-text-primary block md:table-cell">
+              <td className="px-4 pb-3 md:px-5 md:py-3.5 text-sm font-semibold text-text-primary block md:table-cell">
                 {value}
               </td>
             </tr>

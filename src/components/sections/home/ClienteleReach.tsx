@@ -306,7 +306,7 @@ export function ClienteleReach() {
             const Icon = iconMap[item.icon];
             return (
               <AnimateIn key={index} variant="scaleUp" delay={0.2 + index * 0.08}>
-                <div className="glass-panel-dark rounded-full px-5 py-2.5 flex items-center gap-2.5 hover:bg-[rgba(255,255,255,0.12)] hover:border-[rgba(255,255,255,0.15)] hover:shadow-[0_4px_16px_rgba(197,39,37,0.1)] transition-all duration-300 cursor-default">
+                <div className="glass-panel-dark rounded-full px-3 py-2 md:px-5 md:py-2.5 flex items-center gap-2 md:gap-2.5 hover:bg-[rgba(255,255,255,0.12)] hover:border-[rgba(255,255,255,0.15)] hover:shadow-[0_4px_16px_rgba(197,39,37,0.1)] transition-all duration-300 cursor-default">
                   {Icon && (
                     <Icon className="w-4 h-4 text-[rgba(197,39,37,0.7)] transition-colors duration-300" />
                   )}
